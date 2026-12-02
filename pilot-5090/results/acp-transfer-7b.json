@@ -1,0 +1,59 @@
+{
+  "elapsed_seconds": 152.63109360262752,
+  "tasks": [
+    {
+      "id": "render",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 521,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 521,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 33.65891641378403,
+      "independent_pass": false
+    },
+    {
+      "id": "inventory",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 393,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 393,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 18.564823478460312,
+      "independent_pass": false
+    },
+    {
+      "id": "billing",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 418,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 416,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 15.946874413639307,
+      "independent_pass": false
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "problem": "p04",
+  "correctness": [
+    {
+      "id": "local-0-matrix",
+      "seed": 7300,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "matrix",
+        "M": 1031,
+        "K": 512,
+        "N": 128
+      }
+    },
+    {
+      "id": "local-1-matrix",
+      "seed": 7301,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "matrix",
+        "M": 12307,
+        "K": 128,
+        "N": 512
+      }
+    },
+    {
+      "id": "local-2-conv",
+      "seed": 7302,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 16,
+        "Cout": 8,
+        "H": 32,
+        "W": 16,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "local-3-conv",
+      "seed": 7303,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "conv",
+        "B": 8,
+        "Cin": 32,
+        "Cout": 64,
+        "H": 64,
+        "W": 32,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "local-4-norm",
+      "seed": 7304,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "norm",
+        "M": 1321,
+        "D": 256
+      }
+    },
+    {
+      "id": "local-5-norm",
+      "seed": 7305,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "norm",
+        "M": 12307,
+        "D": 512
+      }
+    }
+  ],
+  "performance": [
+    {
+      "id": "local-0-matrix",
+      "seed": 7300,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "matrix",
+        "M": 1031,
+        "K": 512,
+        "N": 128
+      }
+    },
+    {
+      "id": "local-1-matrix",
+      "seed": 7301,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "matrix",
+        "M": 12307,
+        "K": 128,
+        "N": 512
+      }
+    },
+    {
+      "id": "local-2-conv",
+      "seed": 7302,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 16,
+        "Cout": 8,
+        "H": 32,
+        "W": 16,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "local-3-conv",
+      "seed": 7303,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "conv",
+        "B": 8,
+        "Cin": 32,
+        "Cout": 64,
+        "H": 64,
+        "W": 32,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "local-4-norm",
+      "seed": 7304,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "norm",
+        "M": 1321,
+        "D": 256
+      }
+    },
+    {
+      "id": "local-5-norm",
+      "seed": 7305,
+      "kind": "normal",
+      "calls": 3,
+      "workload": {
+        "family": "norm",
+        "M": 12307,
+        "D": 512
+      }
+    }
+  ],
+  "rounds": 3,
+  "warmups": 5,
+  "measurements": 5
+}

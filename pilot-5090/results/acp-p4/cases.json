@@ -1,0 +1,114 @@
+{
+  "problem": "p04",
+  "device": "cuda:0",
+  "official_hardware_verified": false,
+  "finished": true,
+  "correctness_required": 9,
+  "performance_required": 3,
+  "correctness": [
+    {
+      "id": "public-matrix-0",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.34871147107332945
+    },
+    {
+      "id": "public-matrix-1",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.03286263509653509
+    },
+    {
+      "id": "public-matrix-2",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.08977088797837496
+    },
+    {
+      "id": "public-conv-0",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.15365787595510483
+    },
+    {
+      "id": "public-conv-1",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.009089207043871284
+    },
+    {
+      "id": "public-conv-2",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.022833912167698145
+    },
+    {
+      "id": "public-norm-0",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.008758201962336898
+    },
+    {
+      "id": "public-norm-1",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.028784970985725522
+    },
+    {
+      "id": "public-norm-2",
+      "numerical_passed": true,
+      "passed": true,
+      "seconds": 0.11580862407572567
+    }
+  ],
+  "performance": [
+    {
+      "id": "public-matrix-1",
+      "correct": true,
+      "baseline_seconds": [
+        0.0008542765863239765,
+        0.0008415607735514641,
+        0.0008398241829127073
+      ],
+      "candidate_seconds": [
+        0.0003221397753804922,
+        0.00031938222236931323,
+        0.0003200578037649393
+      ],
+      "baseline_median": 0.0008415607735514641,
+      "candidate_median": 0.0003200578037649393
+    },
+    {
+      "id": "public-conv-1",
+      "correct": true,
+      "baseline_seconds": [
+        0.00019652163609862328,
+        0.00019041839987039567,
+        0.00017934823408722879
+      ],
+      "candidate_seconds": [
+        5.084499716758728e-05,
+        5.120737478137016e-05,
+        4.980480298399925e-05
+      ],
+      "baseline_median": 0.00019041839987039567,
+      "candidate_median": 5.084499716758728e-05
+    },
+    {
+      "id": "public-norm-1",
+      "correct": true,
+      "baseline_seconds": [
+        0.00090736816637218,
+        0.0009067674167454242,
+        0.000905685406178236
+      ],
+      "candidate_seconds": [
+        0.00038591562770307064,
+        0.00038530980236828327,
+        0.0003861609846353531
+      ],
+      "baseline_median": 0.0009067674167454242,
+      "candidate_median": 0.00038591562770307064
+    }
+  ]
+}

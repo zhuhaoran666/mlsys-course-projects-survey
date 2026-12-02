@@ -1,0 +1,8 @@
+{
+  "id": "billing",
+  "editable_paths": [
+    "src/intervals.py",
+    "src/charges.py"
+  ],
+  "description": "Calculate parking charges for half-open, integer-minute stays. Split crossing-midnight stays by calendar day. Within each day count the union of occupied minutes, including nested or overlapping stays. Round up ONCE per day's total occupied minutes to whole blocks. Apply the daily cap after multiplication, independently for each day. Preserve validation, empty stays, and per-day line item output."
+}

@@ -1,0 +1,401 @@
+{
+  "elapsed_seconds": 31.912853830028325,
+  "tasks": [
+    {
+      "id": "public-000",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 2.553822438698262,
+      "independent_pass": false
+    },
+    {
+      "id": "public-001",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.0466299010440707,
+      "independent_pass": false
+    },
+    {
+      "id": "public-002",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 40,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.5824332642368972,
+      "independent_pass": false
+    },
+    {
+      "id": "public-003",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.3232539249584079,
+      "independent_pass": false
+    },
+    {
+      "id": "public-004",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.3640209781005979,
+      "independent_pass": false
+    },
+    {
+      "id": "public-005",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 64,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 3.1336808539927006,
+      "independent_pass": false
+    },
+    {
+      "id": "public-006",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.6024203361012042,
+      "independent_pass": false
+    },
+    {
+      "id": "public-007",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 90,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 3.2361173727549613,
+      "independent_pass": false
+    },
+    {
+      "id": "public-008",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.7200918411836028,
+      "independent_pass": false
+    },
+    {
+      "id": "public-009",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.39326472114771605,
+      "independent_pass": false
+    },
+    {
+      "id": "public-010",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.39001641562208533,
+      "independent_pass": false
+    },
+    {
+      "id": "public-011",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.39230117993429303,
+      "independent_pass": false
+    },
+    {
+      "id": "public-012",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.336729383096099,
+      "independent_pass": false
+    },
+    {
+      "id": "public-013",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.0196805326268077,
+      "independent_pass": false
+    },
+    {
+      "id": "public-014",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.007526689209044,
+      "independent_pass": false
+    },
+    {
+      "id": "public-015",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 13,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 13,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.0139101007953286,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-function-windows",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 1.0167696680873632,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-function-wrap",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.8048665667884052,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-config-tiers",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.6271922611631453,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-config-layer",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.7400031737051904,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-state-batches",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "output_error": "Cannot associate code block with a unique editable file"
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.6009593247435987,
+      "independent_pass": false
+    },
+    {
+      "id": "probe-state-undo",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 9,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 9,
+          "visible_pass": false
+        }
+      ],
+      "visible_pass": false,
+      "seconds": 0.7845076159574091,
+      "independent_pass": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "render",
+  "editable_paths": [
+    "src/profiles.py",
+    "src/render.py",
+    "config/reports.toml"
+  ],
+  "description": "Render delimited tables using config/reports.toml. Profiles optionally extend another profile by name. Resolve the complete ancestry from defaults to parents to the named profile, then apply caller overrides per key, including explicit false or empty strings. Validate the effective settings. Unknown or cyclic profile chains raise ValueError. Rendering preserves row width and CSV escaping."
+}

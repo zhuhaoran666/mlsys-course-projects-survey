@@ -1,0 +1,40 @@
+{
+  "agent": {
+    "file_mode.py": "49c66352fc4803c0a0ad97e0a11522c98737575cb2ce377e02f4d992562dee35",
+    "run_p2.py": "6938d3e2567e8725b733db3e2f6c8e269a17cdcea401166202d9b55bc3d65c85"
+  },
+  "inputs": {
+    "billing/repo/src/charges.py": "55c339aa5551495b40ad967247af6a708d6c554eb1823890f6caeba505b6b09f",
+    "billing/repo/src/intervals.py": "03a1c60732f713c799f438842876556330250c6df19c37395e02df8dc98def33",
+    "billing/repo/tests/test_visible.py": "3dc0d9656ff7be50ca9492a9a13f525a91f3676f83f96c8c0cba165aa0ac269e",
+    "billing/task.json": "3762b188e76bd1e7bacfabe0b65280e61b027875b0d0394ac4e4fdbf7eb630fa",
+    "inventory/repo/src/endpoint.py": "c2b38af1e068d6f6f760be035328b6a3f9143d0246c54b68958f2d9d87d12589",
+    "inventory/repo/src/lots.py": "c2a0f7d4bdd0825dbc41d981de2741e9d9ec7bde5199f903e31388a5d2f5254d",
+    "inventory/repo/tests/test_visible.py": "4a6cc1d1b982703bd596230d00b7d888e10905d70cd1eb034825f395d86df2ec",
+    "inventory/task.json": "2fb9f7c2ed6b6a0eff2734e171211a20bb86530366cda6135f7d3f1fe0b56f3b",
+    "regression/billing.py": "c079e3af8fc68a612cbbcee7c5d4906db5cb73778973a39132b126e5cd40a66f",
+    "regression/inventory.py": "0f760b37b90a318ebcfc69d900becaadb76d08abce2d595bfe591e8caf9b17b5",
+    "regression/render.py": "a9801b563294aa856708ab9c442698e382f949eafd5dccc257de20801235aa08",
+    "render/repo/config/reports.toml": "397b31f5429c63499acd7e3ef2c8a4dc82c4ee99e07fbe202c7dd75a88a60fa0",
+    "render/repo/src/profiles.py": "273e3f70aa5b1ff9a83df45e3c25e38111b776a25e92084e27449fe3b80a1e2f",
+    "render/repo/src/render.py": "6e01451839b0bbf5a3e7e4204cb9c70ea4cce60c9fd08a06cc2bdb6effe815be",
+    "render/repo/tests/test_visible.py": "0884e25c5befcce50fd9a02e65b54924e329a5e79bb9302c79be2b672b99bfd7",
+    "render/task.json": "eb21083cee9cd52fd16e77b4adac4e8d98781305752658d67e9bc37fe075ac8b"
+  },
+  "nonblank_editable_lines": {
+    "billing": {
+      "src/charges.py": 21,
+      "src/intervals.py": 21
+    },
+    "inventory": {
+      "src/endpoint.py": 26,
+      "src/lots.py": 25
+    },
+    "render": {
+      "config/reports.toml": 13,
+      "src/profiles.py": 31,
+      "src/render.py": 16
+    }
+  },
+  "package_sha256": "6e1d6f6945b1a7138d76d4812066bb9efb3b4e1c8eeb57fdd901558a8f2bb9b2"
+}

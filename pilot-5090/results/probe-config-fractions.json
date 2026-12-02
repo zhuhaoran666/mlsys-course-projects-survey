@@ -1,0 +1,42 @@
+[
+  {
+    "id": "public-008",
+    "posthoc": true,
+    "key": "multiplier",
+    "replacement_value": 2.5,
+    "argument": 2,
+    "expected": 5.0,
+    "7b_pass": false,
+    "reference_pass": true
+  },
+  {
+    "id": "public-009",
+    "posthoc": true,
+    "key": "offset",
+    "replacement_value": 2.5,
+    "argument": 1,
+    "expected": 3.5,
+    "7b_pass": false,
+    "reference_pass": true
+  },
+  {
+    "id": "public-010",
+    "posthoc": true,
+    "key": "minimum",
+    "replacement_value": 2.5,
+    "argument": 1,
+    "expected": 2.5,
+    "7b_pass": false,
+    "reference_pass": true
+  },
+  {
+    "id": "public-011",
+    "posthoc": true,
+    "key": "maximum",
+    "replacement_value": 2.5,
+    "argument": 4,
+    "expected": 2.5,
+    "7b_pass": false,
+    "reference_pass": true
+  }
+]

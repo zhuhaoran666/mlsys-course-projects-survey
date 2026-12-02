@@ -1,0 +1,16 @@
+[defaults]
+delimiter = ","
+header = true
+missing = "NA"
+
+[profiles.compact]
+delimiter = ";"
+missing = "?"
+
+[profiles.audit]
+extends = "compact"
+header = false
+
+[profiles.archive]
+extends = "audit"
+missing = "-"

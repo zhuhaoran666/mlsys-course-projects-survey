@@ -1,0 +1,289 @@
+{
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.8.0a0+5228986c39.nv25.06",
+  "submission_sha256": "35065942bd8a08e069f6d145d3a22eefba040f641e9b581c5f1d38157015dfe5",
+  "bfloat16_reduce": true,
+  "finished": true,
+  "workloads": [
+    {
+      "workload": {
+        "family": "matrix",
+        "M": 65536,
+        "K": 1024,
+        "N": 1024
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 121634816,
+          "device_reserved_peak_delta_bytes": 100663296,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 1.5231550387944281e-05,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217728
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 121634816,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 1.0116749623091944e-05,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217728
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 121634816,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 7.298262314763737e-06,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217729
+        }
+      ]
+    },
+    {
+      "workload": {
+        "family": "matrix",
+        "M": 8193,
+        "K": 1024,
+        "N": 128
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 55050240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194304
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 55050240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194304
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 55050240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194305
+        }
+      ]
+    },
+    {
+      "workload": {
+        "family": "conv",
+        "B": 8,
+        "Cin": 64,
+        "Cout": 64,
+        "H": 128,
+        "W": 128,
+        "kernel": 3
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 67183104,
+          "device_reserved_peak_delta_bytes": 35651584,
+          "pinned_output_bytes": 16777216,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.002239611885394518,
+          "max_abs": 0.015625,
+          "pinned_allocated_bytes_peak_delta_bytes": 16777216
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 67183104,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 16777216,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0018082828346307168,
+          "max_abs": 0.015625,
+          "pinned_allocated_bytes_peak_delta_bytes": 16777216
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 67183104,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 16777216,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0013982346043727018,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 16777217
+        }
+      ]
+    },
+    {
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 64,
+        "Cout": 8,
+        "H": 16,
+        "W": 128,
+        "kernel": 1
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 655360,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 65536,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0021018825552755332,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 65536
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 655360,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 65536,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0017890532546421254,
+          "max_abs": 0.015625,
+          "pinned_allocated_bytes_peak_delta_bytes": 65536
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 655360,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 65536,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0014839921884718752,
+          "max_abs": 0.0078125,
+          "pinned_allocated_bytes_peak_delta_bytes": 65537
+        }
+      ]
+    },
+    {
+      "workload": {
+        "family": "norm",
+        "M": 65536,
+        "D": 1024
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 117514240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217728
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 117514240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217728
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 117514240,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 134217728,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 134217729
+        }
+      ]
+    },
+    {
+      "workload": {
+        "family": "norm",
+        "M": 8193,
+        "D": 128
+      },
+      "calls": [
+        {
+          "call": 0,
+          "device_workspace_peak_delta_bytes": 10552320,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": null,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194304
+        },
+        {
+          "call": 1,
+          "device_workspace_peak_delta_bytes": 10552320,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194304
+        },
+        {
+          "call": 2,
+          "device_workspace_peak_delta_bytes": 10552320,
+          "device_reserved_peak_delta_bytes": 0,
+          "pinned_output_bytes": 2097408,
+          "previous_output_unchanged": true,
+          "passed": true,
+          "violations": 0,
+          "relative_l2": 0.0,
+          "max_abs": 0.0,
+          "pinned_allocated_bytes_peak_delta_bytes": 4194305
+        }
+      ]
+    }
+  ]
+}

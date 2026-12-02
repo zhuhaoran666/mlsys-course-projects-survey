@@ -1,0 +1,150 @@
+{
+  "problem": "p04",
+  "correctness": [
+    {
+      "id": "fresh-0-matrix",
+      "seed": 9200,
+      "kind": "normal",
+      "workload": {
+        "family": "matrix",
+        "M": 2570,
+        "K": 128,
+        "N": 128
+      }
+    },
+    {
+      "id": "fresh-1-matrix",
+      "seed": 9201,
+      "kind": "normal",
+      "workload": {
+        "family": "matrix",
+        "M": 21837,
+        "K": 1024,
+        "N": 256
+      }
+    },
+    {
+      "id": "fresh-2-conv",
+      "seed": 9202,
+      "kind": "normal",
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 64,
+        "Cout": 16,
+        "H": 64,
+        "W": 128,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "fresh-3-conv",
+      "seed": 9203,
+      "kind": "normal",
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 16,
+        "W": 16,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "fresh-4-norm",
+      "seed": 9204,
+      "kind": "normal",
+      "workload": {
+        "family": "norm",
+        "M": 3583,
+        "D": 1024
+      }
+    },
+    {
+      "id": "fresh-5-norm",
+      "seed": 9205,
+      "kind": "normal",
+      "workload": {
+        "family": "norm",
+        "M": 32767,
+        "D": 256
+      }
+    }
+  ],
+  "performance": [
+    {
+      "id": "fresh-0-matrix",
+      "seed": 9200,
+      "kind": "normal",
+      "workload": {
+        "family": "matrix",
+        "M": 2570,
+        "K": 128,
+        "N": 128
+      }
+    },
+    {
+      "id": "fresh-1-matrix",
+      "seed": 9201,
+      "kind": "normal",
+      "workload": {
+        "family": "matrix",
+        "M": 21837,
+        "K": 1024,
+        "N": 256
+      }
+    },
+    {
+      "id": "fresh-2-conv",
+      "seed": 9202,
+      "kind": "normal",
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 64,
+        "Cout": 16,
+        "H": 64,
+        "W": 128,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "fresh-3-conv",
+      "seed": 9203,
+      "kind": "normal",
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 16,
+        "W": 16,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "fresh-4-norm",
+      "seed": 9204,
+      "kind": "normal",
+      "workload": {
+        "family": "norm",
+        "M": 3583,
+        "D": 1024
+      }
+    },
+    {
+      "id": "fresh-5-norm",
+      "seed": 9205,
+      "kind": "normal",
+      "workload": {
+        "family": "norm",
+        "M": 32767,
+        "D": 256
+      }
+    }
+  ],
+  "warmups": 5,
+  "measurements": 5,
+  "rounds": 3
+}

@@ -1,0 +1,8 @@
+{
+  "id": "inventory",
+  "editable_paths": [
+    "src/lots.py",
+    "src/endpoint.py"
+  ],
+  "description": "Inventory consists of dated lots per product. Shipments consume oldest arrival first within a product, including partial lots. One order may request several products, even the same product on multiple lines. A shortage rejects the entire order and leaves every lot unchanged. On success return the exact removed lot quantities in request order. Events return independent snapshots. Existing receipts, empty orders and quantity validation must keep working."
+}
