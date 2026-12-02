@@ -1,0 +1,44 @@
+{
+  "tokenizers": "0.22.2",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "sha256": {
+    "public.zip": "d9cb4991512a005d450eec2c02d5136a9579d5a9391bd0d0937e577535350909",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  "reference_length_definition": "Published solution text plus one assistant EOS token.",
+  "train": {
+    "chat_prompt": {
+      "n": 512,
+      "min": 49,
+      "median": 83.5,
+      "max": 169,
+      "above_limit": 0
+    },
+    "reference_answer": {
+      "n": 512,
+      "min": 40,
+      "median": 112.0,
+      "max": 426,
+      "above_limit": 0
+    },
+    "reference_answers_with_calculator_markers": 508
+  },
+  "dev": {
+    "chat_prompt": {
+      "n": 64,
+      "min": 54,
+      "median": 81.5,
+      "max": 153,
+      "above_limit": 0
+    },
+    "reference_answer": {
+      "n": 64,
+      "min": 41,
+      "median": 112.0,
+      "max": 237,
+      "above_limit": 0
+    },
+    "reference_answers_with_calculator_markers": 63
+  }
+}

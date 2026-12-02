@@ -1,0 +1,2412 @@
+{
+  "scope": "Mathematical CPU checks only, no Ascend timing. All public correctness inputs. Additional local boundary probes use the public generator. Hidden inputs unavailable.",
+  "source": "https://mlsys.github.io/projects/downloads/p05-public.zip",
+  "source_zip_sha256": "3f59fba308e36557d485a55e58a32247643414d7f7de50892a4a975c92e746e3",
+  "script_sha256": "950560122aaeb8777162d006ae3385eb72bf5b1417ac5f0b7919197d9cc8a596",
+  "environment": {
+    "torch": "2.15.0",
+    "python": "3.12.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "device": "cpu",
+    "torch_cpu_threads": 1
+  },
+  "comparison": "Public reference.make_inputs and reference.forward, public check.close on output and final state independently. Finite matching dtype/shape; each absolute error <= 0.02 + 0.02*abs(ref); relative L2 <= 0.02, or max_abs when reference norm is zero.",
+  "maps": "A_t = (I-beta*k*k^T) diag(exp(g)), B_t = beta*k*v^T. Earlier map (A1,B1) followed by (A2,B2) gives (A2@A1,A2@B1+B2). The reverse control flips those two maps.",
+  "reset": "The first chunk honors the provided initial state. Later chunks start from zero.",
+  "public_cases": [
+    {
+      "case": {
+        "id": "public-0-0",
+        "shape": [
+          1,
+          64,
+          1
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5100
+      },
+      "split_at": 31,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.017578125,
+            "relative_l2": 0.11272727152992353,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1695556342601776,
+            "relative_l2": 0.10122144515077557,
+            "elementwise_violations": 1255
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0897216796875,
+            "relative_l2": 0.8750004679114637,
+            "elementwise_violations": 1507
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.6155547540710976e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.5646418012785767e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.5646418012785767e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-0-1",
+        "shape": [
+          1,
+          64,
+          1
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5101
+      },
+      "split_at": 31,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.02197265625,
+            "relative_l2": 0.11285299490622315,
+            "elementwise_violations": 1
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.21568697690963745,
+            "relative_l2": 0.13479413590695846,
+            "elementwise_violations": 1353
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.10211181640625,
+            "relative_l2": 0.8750004351552112,
+            "elementwise_violations": 1842
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.9864258616437235e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.086162567138672e-07,
+            "relative_l2": 1.7540759632932124e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.086162567138672e-07,
+            "relative_l2": 1.7540759632932124e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-0-2",
+        "shape": [
+          1,
+          64,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "random",
+        "seed": 5102
+      },
+      "split_at": 31,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 6.753034455404874e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.7099468794217498e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.02392578125,
+            "relative_l2": 0.11371733183039599,
+            "elementwise_violations": 1
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1999683380126953,
+            "relative_l2": 0.12413607448280728,
+            "elementwise_violations": 1489
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.1187744140625,
+            "relative_l2": 0.8750004228068285,
+            "elementwise_violations": 1736
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 6.040097549991472e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.5331974029541016e-07,
+            "relative_l2": 1.828584625122224e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 6.753034455404874e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.7099468794217498e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 6.040097549991472e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.6944353994325688e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 6.040097549991472e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.6944353994325688e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-1-0",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5110
+      },
+      "split_at": 64,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.8743019104003906e-07,
+            "relative_l2": 1.4820634901064426e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0205078125,
+            "relative_l2": 0.11255607397905587,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1798405647277832,
+            "relative_l2": 0.10942477326542974,
+            "elementwise_violations": 1437
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.05569815635681152,
+            "relative_l2": 0.09238508987610865,
+            "elementwise_violations": 30
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.116620659828186,
+            "relative_l2": 0.9602046042999706,
+            "elementwise_violations": 3843
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.121337890625,
+            "relative_l2": 0.8750003076531346,
+            "elementwise_violations": 1911
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 3.0517578125e-05,
+            "relative_l2": 1.44312952675316e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 2.1928887603390697e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.321796178817749,
+            "relative_l2": 0.2912845701771921,
+            "elementwise_violations": 2645
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.8743019104003906e-07,
+            "relative_l2": 1.4820634901064426e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.8743019104003906e-07,
+            "relative_l2": 1.4820634901064426e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-1-1",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5111
+      },
+      "split_at": 64,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.2782554626464844e-07,
+            "relative_l2": 1.451564746252169e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0224609375,
+            "relative_l2": 0.10601624285306173,
+            "elementwise_violations": 1
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.21455824375152588,
+            "relative_l2": 0.12957641979916937,
+            "elementwise_violations": 1486
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.05685615539550781,
+            "relative_l2": 0.09993440464845892,
+            "elementwise_violations": 30
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.1050537824630737,
+            "relative_l2": 0.9822939139427117,
+            "elementwise_violations": 3833
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.10040283203125,
+            "relative_l2": 0.8750003755774428,
+            "elementwise_violations": 1770
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 4.76837158203125e-07,
+            "relative_l2": 2.403695633963306e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 2.2158432649025722e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1622454673051834,
+            "relative_l2": 0.18392893397803736,
+            "elementwise_violations": 2187
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.2782554626464844e-07,
+            "relative_l2": 1.451564746252169e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.2782554626464844e-07,
+            "relative_l2": 1.451564746252169e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-1-2",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "random",
+        "seed": 5112
+      },
+      "split_at": 64,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 6.103515625e-05,
+            "relative_l2": 3.445484994096842e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 1.8916631364626826e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.01513671875,
+            "relative_l2": 0.10921901262387508,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1577293872833252,
+            "relative_l2": 0.10068261070819341,
+            "elementwise_violations": 1334
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0560302734375,
+            "relative_l2": 0.10071767401941456,
+            "elementwise_violations": 23
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.1254674196243286,
+            "relative_l2": 0.8881881883471411,
+            "elementwise_violations": 3823
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.09869384765625,
+            "relative_l2": 0.8750004590779271,
+            "elementwise_violations": 1568
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 6.103515625e-05,
+            "relative_l2": 3.846238342175119e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 1.9706154446682456e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 6.103515625e-05,
+            "relative_l2": 3.445484994096842e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.4535675048828125,
+            "relative_l2": 0.4485239006791222,
+            "elementwise_violations": 3131
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 6.103515625e-05,
+            "relative_l2": 3.445484994096842e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 1.9788579175198562e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 6.103515625e-05,
+            "relative_l2": 3.445484994096842e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 1.9788579175198562e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-2-0",
+        "shape": [
+          1,
+          128,
+          2
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5120
+      },
+      "split_at": 63,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.9073486328125e-06,
+            "relative_l2": 6.433860821458621e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.7630214448463457e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.03076171875,
+            "relative_l2": 0.11174430873482356,
+            "elementwise_violations": 3
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.25136643648147583,
+            "relative_l2": 0.12435844870486669,
+            "elementwise_violations": 2982
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.080322265625,
+            "relative_l2": 0.24753320655083078,
+            "elementwise_violations": 676
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.03925264626741409,
+            "relative_l2": 0.02839500972516843,
+            "elementwise_violations": 55
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.138427734375,
+            "relative_l2": 0.8750019742301326,
+            "elementwise_violations": 7367
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 9.5367431640625e-07,
+            "relative_l2": 2.540726817033351e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.5762786865234375e-07,
+            "relative_l2": 1.8614882650611834e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.9073486328125e-06,
+            "relative_l2": 6.433860821458621e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.5070140361785889,
+            "relative_l2": 1.3759968197049537,
+            "elementwise_violations": 7750
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 2.84061889586507e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.76837158203125e-07,
+            "relative_l2": 2.2456160192220432e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.1920928955078125e-07,
+            "relative_l2": 2.84061889586507e-08,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.76837158203125e-07,
+            "relative_l2": 2.2456160192220432e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-2-1",
+        "shape": [
+          1,
+          128,
+          2
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5121
+      },
+      "split_at": 63,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 3.822680010130035e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.7283929028842083e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.02587890625,
+            "relative_l2": 0.11606970814975218,
+            "elementwise_violations": 4
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.2744693160057068,
+            "relative_l2": 0.12235719987787465,
+            "elementwise_violations": 2756
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.11568450927734375,
+            "relative_l2": 0.26370420878000744,
+            "elementwise_violations": 642
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.035917460918426514,
+            "relative_l2": 0.030357154890345708,
+            "elementwise_violations": 50
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.11962890625,
+            "relative_l2": 0.8750020555687562,
+            "elementwise_violations": 7101
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 3.823115490412241e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.682209014892578e-07,
+            "relative_l2": 1.877689434760743e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 3.822680010130035e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.3623727560043335,
+            "relative_l2": 1.3732400192105012,
+            "elementwise_violations": 7762
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 3.822527273830639e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.5762786865234375e-07,
+            "relative_l2": 2.0762348035801565e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 3.822527273830639e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.5762786865234375e-07,
+            "relative_l2": 2.0762348035801565e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-2-2",
+        "shape": [
+          1,
+          128,
+          2
+        ],
+        "state": "nonzero",
+        "mode": "random",
+        "seed": 5122
+      },
+      "split_at": 63,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 9.314513514020148e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.5762786865234375e-07,
+            "relative_l2": 1.777743930442929e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.025390625,
+            "relative_l2": 0.1128868099153462,
+            "elementwise_violations": 4
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.22924041748046875,
+            "relative_l2": 0.1319401769922859,
+            "elementwise_violations": 3071
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.10926437377929688,
+            "relative_l2": 0.2659203082824538,
+            "elementwise_violations": 646
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.03730783611536026,
+            "relative_l2": 0.029702813584725304,
+            "elementwise_violations": 51
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.128173828125,
+            "relative_l2": 0.8750018483487755,
+            "elementwise_violations": 7266
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 9.314513514020148e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 3.5762786865234375e-07,
+            "relative_l2": 1.8647272729614188e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": true,
+            "max_abs": 3.814697265625e-06,
+            "relative_l2": 9.314513514020148e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.566528558731079,
+            "relative_l2": 1.3688569438658351,
+            "elementwise_violations": 7779
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 7.62939453125e-06,
+            "relative_l2": 2.7943540542060444e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 7.152557373046875e-07,
+            "relative_l2": 2.2612552605784322e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 7.62939453125e-06,
+            "relative_l2": 2.7943540542060444e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 7.152557373046875e-07,
+            "relative_l2": 2.2612552605784322e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-3-0",
+        "shape": [
+          2,
+          257,
+          2
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5130
+      },
+      "split_at": 129,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00048828125,
+            "relative_l2": 5.951943213119116e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.364418029785156e-07,
+            "relative_l2": 2.240491963859744e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.02685546875,
+            "relative_l2": 0.1152458211126501,
+            "elementwise_violations": 7
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.26328009366989136,
+            "relative_l2": 0.11973793281670682,
+            "elementwise_violations": 5810
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.12017631530761719,
+            "relative_l2": 0.312660202465566,
+            "elementwise_violations": 3969
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.1376651525497437,
+            "relative_l2": 0.9700571162287628,
+            "elementwise_violations": 15309
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.1435546875,
+            "relative_l2": 0.8750031615125964,
+            "elementwise_violations": 29597
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00048828125,
+            "relative_l2": 6.120326597741524e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.364418029785156e-07,
+            "relative_l2": 2.3356696110732745e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.154296875,
+            "relative_l2": 0.37679792347254104,
+            "elementwise_violations": 4886
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.5951690673828125,
+            "relative_l2": 1.452920948142731,
+            "elementwise_violations": 15609
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00048828125,
+            "relative_l2": 6.158645623595714e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.7312158015636283e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00048828125,
+            "relative_l2": 6.158645623595714e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.7312158015636283e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-3-1",
+        "shape": [
+          2,
+          257,
+          2
+        ],
+        "state": "none",
+        "mode": "random",
+        "seed": 5131
+      },
+      "split_at": 129,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.000244140625,
+            "relative_l2": 3.0134716046680367e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.364418029785156e-07,
+            "relative_l2": 2.0697714058054108e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0308837890625,
+            "relative_l2": 0.11849465652249132,
+            "elementwise_violations": 7
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.20050042867660522,
+            "relative_l2": 0.10906383677251759,
+            "elementwise_violations": 5831
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.13485956192016602,
+            "relative_l2": 0.3325169162065039,
+            "elementwise_violations": 4543
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.2264904975891113,
+            "relative_l2": 0.9259210001885748,
+            "elementwise_violations": 15350
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.1512451171875,
+            "relative_l2": 0.8750028918280269,
+            "elementwise_violations": 30492
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.000244140625,
+            "relative_l2": 4.169966559473773e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.960464477539062e-07,
+            "relative_l2": 2.1442962433873814e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.13232421875,
+            "relative_l2": 0.37639542692804806,
+            "elementwise_violations": 4913
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.4799669981002808,
+            "relative_l2": 1.356306419015451,
+            "elementwise_violations": 15605
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.000244140625,
+            "relative_l2": 4.110603633913771e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.6307775314519826e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.000244140625,
+            "relative_l2": 4.110603633913771e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.6307775314519826e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "public-3-2",
+        "shape": [
+          2,
+          257,
+          2
+        ],
+        "state": "nonzero",
+        "mode": "random",
+        "seed": 5132
+      },
+      "split_at": 129,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0001220703125,
+            "relative_l2": 2.2459142896010135e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 2.1367281094648775e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0302734375,
+            "relative_l2": 0.11675218901142786,
+            "elementwise_violations": 8
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.25133317708969116,
+            "relative_l2": 0.12314365410290964,
+            "elementwise_violations": 5661
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.1177978515625,
+            "relative_l2": 0.3310983012590276,
+            "elementwise_violations": 4415
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.1536469459533691,
+            "relative_l2": 0.9378469313380745,
+            "elementwise_violations": 15137
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.13671875,
+            "relative_l2": 0.8750029824621957,
+            "elementwise_violations": 29625
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk16": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0001220703125,
+            "relative_l2": 1.771479176616351e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.76837158203125e-07,
+            "relative_l2": 2.25727496696071e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "reverse_chunk64_maps": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.154296875,
+            "relative_l2": 0.38236456783949047,
+            "elementwise_violations": 4855
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.6031807661056519,
+            "relative_l2": 1.4488413253982952,
+            "elementwise_violations": 15468
+          }
+        },
+        "split_chunk64_vs_reference_whole": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0001220703125,
+            "relative_l2": 2.2502332919866285e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.7070249282075806e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "split_chunk64_vs_reference_split": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0001220703125,
+            "relative_l2": 2.2502332919866285e-05,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.980232238769531e-07,
+            "relative_l2": 1.7070249282075806e-07,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    }
+  ],
+  "local_boundary_cases": [
+    {
+      "case": {
+        "id": "local-zero_q",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "zero_q",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 4.172325134277344e-07,
+            "relative_l2": 1.8916631364626826e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.1577293872833252,
+            "relative_l2": 0.10068261070819341,
+            "elementwise_violations": 1334
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.1254674196243286,
+            "relative_l2": 0.8881881883471411,
+            "elementwise_violations": 3823
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-zero_k",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "zero_k",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 5.960464477539063e-08,
+            "relative_l2": 3.3043181159571137e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.122274160385132e-09,
+            "relative_l2": 2.9168159021609576e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0025634765625,
+            "relative_l2": 0.14171950890893728,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.003921448718756437,
+            "relative_l2": 0.2950410555335354,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00118255615234375,
+            "relative_l2": 0.014947685777438314,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.006298953201621771,
+            "relative_l2": 1.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0196533203125,
+            "relative_l2": 0.8750006195596467,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-near_zero",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "near_zero",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 3.725290298461914e-09,
+            "relative_l2": 1.6063228723430314e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.9802322387695312e-08,
+            "relative_l2": 1.9533187668460595e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.00026702880859375,
+            "relative_l2": 0.12979002468677306,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.020603109151124954,
+            "relative_l2": 0.10992628549458652,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0004680156707763672,
+            "relative_l2": 0.06694193452033632,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.10296986997127533,
+            "relative_l2": 0.8857144484544319,
+            "elementwise_violations": 1753
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0019359588623046875,
+            "relative_l2": 0.8750006927267387,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-beta_zero",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "beta_zero",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 5.960464477539063e-08,
+            "relative_l2": 3.3043181159571137e-07,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.122274160385132e-09,
+            "relative_l2": 2.9168159021609576e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0025634765625,
+            "relative_l2": 0.14171950890893728,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.003921448718756437,
+            "relative_l2": 0.2950410555335354,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.00118255615234375,
+            "relative_l2": 0.014947685777438314,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.006298953201621771,
+            "relative_l2": 1.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0196533203125,
+            "relative_l2": 0.8750006195596467,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-beta_one",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "beta_one",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 4.717184016833366e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 6.556510925292969e-07,
+            "relative_l2": 2.205541155860036e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0283203125,
+            "relative_l2": 0.10680921465272458,
+            "elementwise_violations": 9
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.2808292508125305,
+            "relative_l2": 0.11634365805172454,
+            "elementwise_violations": 2135
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.10321044921875,
+            "relative_l2": 0.1044846529324214,
+            "elementwise_violations": 38
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 1.572859287261963,
+            "relative_l2": 0.9489883538641782,
+            "elementwise_violations": 3909
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.179443359375,
+            "relative_l2": 0.8750004237933351,
+            "elementwise_violations": 2669
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-gate_zero",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "gate_zero",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 1.52587890625e-05,
+            "relative_l2": 4.567643518689085e-06,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 9.5367431640625e-07,
+            "relative_l2": 2.4882534859472073e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.1719970703125,
+            "relative_l2": 0.15548328053542482,
+            "elementwise_violations": 49
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 2.0592916011810303,
+            "relative_l2": 0.9702526136320154,
+            "elementwise_violations": 3960
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.2093505859375,
+            "relative_l2": 0.875000312241219,
+            "elementwise_violations": 2486
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-gate_low",
+        "shape": [
+          1,
+          65,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "gate_low",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 2.384185791015625e-07,
+            "relative_l2": 1.5752179507106918e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0335693359375,
+            "relative_l2": 0.0767147690887196,
+            "elementwise_violations": 7
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.7639257907867432,
+            "relative_l2": 0.8148656033274596,
+            "elementwise_violations": 3713
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.07647705078125,
+            "relative_l2": 0.8750004957702644,
+            "elementwise_violations": 1000
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "local-one-token",
+        "shape": [
+          1,
+          1,
+          1
+        ],
+        "state": "nonzero",
+        "mode": "random",
+        "seed": 5112
+      },
+      "split_at": null,
+      "comparisons": {
+        "independent_recurrence": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "affine_chunk64": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 5.21540641784668e-08,
+            "relative_l2": 1.3934252715531075e-07,
+            "elementwise_violations": 0
+          }
+        },
+        "column_decay": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0008544921875,
+            "relative_l2": 0.03705489921306543,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": false,
+            "max_abs": 0.009178780019283295,
+            "relative_l2": 0.03809791259060783,
+            "elementwise_violations": 0
+          }
+        },
+        "reset_after_each_64_tokens": {
+          "output": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        },
+        "double_query_scale": {
+          "output": {
+            "pass": false,
+            "max_abs": 0.0157012939453125,
+            "relative_l2": 0.875,
+            "elementwise_violations": 0
+          },
+          "state": {
+            "pass": true,
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "elementwise_violations": 0
+          }
+        }
+      }
+    }
+  ]
+}

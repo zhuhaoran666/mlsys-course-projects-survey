@@ -1,0 +1,597 @@
+{
+  "source": {
+    "course": "https://mlsys.github.io/projects/#project-4",
+    "archive": "https://mlsys.github.io/projects/downloads/p04-public.zip",
+    "zip_sha256": "dd11ff777cc187c501cd5a3d37eef194dfbc6a5e54662c5974e073cf18d5a35b",
+    "entries": [
+      "p04/cases.json",
+      "p04/reference.py:5-34",
+      "p04/check.py:22-50,65-119",
+      "p04/contract.json",
+      "p04/README.md:19-48"
+    ]
+  },
+  "scope": "CPU arithmetic on public shapes and a hypothetical schedule. No accelerator timing.",
+  "traffic_scope": "One BF16 input and output crossing per call. Weights/bias are on device. The baseline also copies its temporary CPU result into the final CPU tensor. Host copies, link framing and device-local traffic are excluded from payload bytes.",
+  "protocol": {
+    "warmups_per_round": 5,
+    "timed_per_round": 5,
+    "rounds": 3,
+    "calls_both_performance_per_shape": 60,
+    "official_counts_public_hidden": {
+      "correctness": [
+        9,
+        24
+      ],
+      "correctness_calls_per_implementation": [
+        9,
+        30
+      ],
+      "performance_shapes": [
+        3,
+        6
+      ],
+      "performance_calls_both": [
+        180,
+        360
+      ]
+    }
+  },
+  "all_public_performance_calls_both": {
+    "calls": 180,
+    "h2d_payload_bytes": 385443840,
+    "d2h_payload_bytes": 519168000
+  },
+  "model": {
+    "parameters": {
+      "h2d_GBps": 20.0,
+      "d2h_GBps": 20.0,
+      "copy_startup_us": 5.0,
+      "compute_startup_us": 3.0,
+      "compute_work_us": 100.0
+    },
+    "units": "Bandwidth is decimal GB/s. Times are microseconds.",
+    "assumptions": "Same per-direction bandwidths and per-chunk startup parameters in all cases. Compute work is linear in rows/images; its full-shape value is illustrative. All inputs are ready, buffers suffice, and no host staging/allocation, submission, final synchronization overhead or contention is charged. The last D2H completes before return in every modeled schedule.",
+    "engines": "One compute engine. Shared copies serialize both directions with all H2Ds first. Independent directional engines each run a FIFO. Chunks compute in input order. Ratios compare serial and overlapped schedules for the same chunk sizes only.",
+    "steady_state_equal_chunks": "For stage times H,C,D, the time per chunk approaches max(H+D,C) with one shared copy engine or max(H,C,D) with independent directional engines. Startup/drain and unequal tails are included in the finite schedules below.",
+    "cuda_background": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/#asynchronous-and-overlapping-transfers-with-computation"
+  },
+  "performance": [
+    {
+      "id": "public-matrix-1",
+      "seed": 4101,
+      "workload": {
+        "family": "matrix",
+        "M": 4097,
+        "K": 256,
+        "N": 512
+      },
+      "input_shape": [
+        4097,
+        256
+      ],
+      "output_shape": [
+        4097,
+        512
+      ],
+      "h2d_payload_bytes": 2097664,
+      "d2h_payload_bytes": 4195328,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        1
+      ],
+      "baseline_chunk_count": 2,
+      "model_by_partition": {
+        "baseline": {
+          "chunk_units": [
+            4096,
+            1
+          ],
+          "h2d_payload_bytes": [
+            2097152,
+            512
+          ],
+          "d2h_payload_bytes": [
+            4194304,
+            1024
+          ],
+          "serial_us": 440.6496,
+          "one_shared_copy_engine_us": 432.599592,
+          "two_directional_copy_engines_us": 432.599592,
+          "same_partition_serial_over_shared": 1.018608,
+          "same_partition_serial_over_duplex": 1.018608
+        },
+        "whole_call": {
+          "chunk_units": [
+            4097
+          ],
+          "h2d_payload_bytes": [
+            2097664
+          ],
+          "d2h_payload_bytes": [
+            4195328
+          ],
+          "serial_us": 427.6496,
+          "one_shared_copy_engine_us": 427.6496,
+          "two_directional_copy_engines_us": 427.6496,
+          "same_partition_serial_over_shared": 1.0,
+          "same_partition_serial_over_duplex": 1.0
+        },
+        "balanced_two": {
+          "chunk_units": [
+            2049,
+            2048
+          ],
+          "h2d_payload_bytes": [
+            1049088,
+            1048576
+          ],
+          "d2h_payload_bytes": [
+            2098176,
+            2097152
+          ],
+          "serial_us": 440.6496,
+          "one_shared_copy_engine_us": 334.6496,
+          "two_directional_copy_engines_us": 330.233004,
+          "same_partition_serial_over_shared": 1.316749,
+          "same_partition_serial_over_duplex": 1.33436
+        },
+        "balanced_four": {
+          "chunk_units": [
+            1025,
+            1024,
+            1024,
+            1024
+          ],
+          "h2d_payload_bytes": [
+            524800,
+            524288,
+            524288,
+            524288
+          ],
+          "d2h_payload_bytes": [
+            1049600,
+            1048576,
+            1048576,
+            1048576
+          ],
+          "serial_us": 466.6496,
+          "one_shared_copy_engine_us": 354.6496,
+          "two_directional_copy_engines_us": 289.024706,
+          "same_partition_serial_over_shared": 1.315805,
+          "same_partition_serial_over_duplex": 1.614566
+        }
+      }
+    },
+    {
+      "id": "public-conv-1",
+      "seed": 4201,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      },
+      "input_shape": [
+        2,
+        16,
+        32,
+        64
+      ],
+      "output_shape": [
+        2,
+        32,
+        32,
+        64
+      ],
+      "h2d_payload_bytes": 131072,
+      "d2h_payload_bytes": 262144,
+      "baseline_chunk_capacity": 1,
+      "baseline_chunk_units": [
+        1,
+        1
+      ],
+      "baseline_chunk_count": 2,
+      "model_by_partition": {
+        "baseline": {
+          "chunk_units": [
+            1,
+            1
+          ],
+          "h2d_payload_bytes": [
+            65536,
+            65536
+          ],
+          "d2h_payload_bytes": [
+            131072,
+            131072
+          ],
+          "serial_us": 145.6608,
+          "one_shared_copy_engine_us": 125.8304,
+          "two_directional_copy_engines_us": 125.8304,
+          "same_partition_serial_over_shared": 1.157596,
+          "same_partition_serial_over_duplex": 1.157596
+        },
+        "whole_call": {
+          "chunk_units": [
+            2
+          ],
+          "h2d_payload_bytes": [
+            131072
+          ],
+          "d2h_payload_bytes": [
+            262144
+          ],
+          "serial_us": 132.6608,
+          "one_shared_copy_engine_us": 132.6608,
+          "two_directional_copy_engines_us": 132.6608,
+          "same_partition_serial_over_shared": 1.0,
+          "same_partition_serial_over_duplex": 1.0
+        }
+      }
+    },
+    {
+      "id": "public-norm-1",
+      "seed": 4301,
+      "workload": {
+        "family": "norm",
+        "M": 4097,
+        "D": 512
+      },
+      "input_shape": [
+        4097,
+        512
+      ],
+      "output_shape": [
+        4097,
+        512
+      ],
+      "h2d_payload_bytes": 4195328,
+      "d2h_payload_bytes": 4195328,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        1
+      ],
+      "baseline_chunk_count": 2,
+      "model_by_partition": {
+        "baseline": {
+          "chunk_units": [
+            4096,
+            1
+          ],
+          "h2d_payload_bytes": [
+            4194304,
+            1024
+          ],
+          "d2h_payload_bytes": [
+            4194304,
+            1024
+          ],
+          "serial_us": 545.5328,
+          "one_shared_copy_engine_us": 537.457192,
+          "two_directional_copy_engines_us": 537.457192,
+          "same_partition_serial_over_shared": 1.015026,
+          "same_partition_serial_over_duplex": 1.015026
+        },
+        "whole_call": {
+          "chunk_units": [
+            4097
+          ],
+          "h2d_payload_bytes": [
+            4195328
+          ],
+          "d2h_payload_bytes": [
+            4195328
+          ],
+          "serial_us": 532.5328,
+          "one_shared_copy_engine_us": 532.5328,
+          "two_directional_copy_engines_us": 532.5328,
+          "same_partition_serial_over_shared": 1.0,
+          "same_partition_serial_over_duplex": 1.0
+        },
+        "balanced_two": {
+          "chunk_units": [
+            2049,
+            2048
+          ],
+          "h2d_payload_bytes": [
+            2098176,
+            2097152
+          ],
+          "d2h_payload_bytes": [
+            2098176,
+            2097152
+          ],
+          "serial_us": 545.5328,
+          "one_shared_copy_engine_us": 439.5328,
+          "two_directional_copy_engines_us": 382.687404,
+          "same_partition_serial_over_shared": 1.241165,
+          "same_partition_serial_over_duplex": 1.425531
+        },
+        "balanced_four": {
+          "chunk_units": [
+            1025,
+            1024,
+            1024,
+            1024
+          ],
+          "h2d_payload_bytes": [
+            1049600,
+            1048576,
+            1048576,
+            1048576
+          ],
+          "d2h_payload_bytes": [
+            1049600,
+            1048576,
+            1048576,
+            1048576
+          ],
+          "serial_us": 571.5328,
+          "one_shared_copy_engine_us": 459.5328,
+          "two_directional_copy_engines_us": 315.264706,
+          "same_partition_serial_over_shared": 1.243726,
+          "same_partition_serial_over_duplex": 1.812866
+        }
+      }
+    }
+  ],
+  "correctness": [
+    {
+      "id": "public-matrix-0",
+      "seed": 4100,
+      "workload": {
+        "family": "matrix",
+        "M": 1024,
+        "K": 128,
+        "N": 256
+      },
+      "input_shape": [
+        1024,
+        128
+      ],
+      "output_shape": [
+        1024,
+        256
+      ],
+      "h2d_payload_bytes": 262144,
+      "d2h_payload_bytes": 524288,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        1024
+      ],
+      "baseline_chunk_count": 1
+    },
+    {
+      "id": "public-matrix-1",
+      "seed": 4101,
+      "workload": {
+        "family": "matrix",
+        "M": 4097,
+        "K": 256,
+        "N": 512
+      },
+      "input_shape": [
+        4097,
+        256
+      ],
+      "output_shape": [
+        4097,
+        512
+      ],
+      "h2d_payload_bytes": 2097664,
+      "d2h_payload_bytes": 4195328,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        1
+      ],
+      "baseline_chunk_count": 2
+    },
+    {
+      "id": "public-matrix-2",
+      "seed": 4102,
+      "workload": {
+        "family": "matrix",
+        "M": 8192,
+        "K": 512,
+        "N": 1024
+      },
+      "input_shape": [
+        8192,
+        512
+      ],
+      "output_shape": [
+        8192,
+        1024
+      ],
+      "h2d_payload_bytes": 8388608,
+      "d2h_payload_bytes": 16777216,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        4096
+      ],
+      "baseline_chunk_count": 2
+    },
+    {
+      "id": "public-conv-0",
+      "seed": 4200,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 16,
+        "W": 16,
+        "kernel": 1
+      },
+      "input_shape": [
+        1,
+        8,
+        16,
+        16
+      ],
+      "output_shape": [
+        1,
+        16,
+        16,
+        16
+      ],
+      "h2d_payload_bytes": 4096,
+      "d2h_payload_bytes": 8192,
+      "baseline_chunk_capacity": 1,
+      "baseline_chunk_units": [
+        1
+      ],
+      "baseline_chunk_count": 1
+    },
+    {
+      "id": "public-conv-1",
+      "seed": 4201,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      },
+      "input_shape": [
+        2,
+        16,
+        32,
+        64
+      ],
+      "output_shape": [
+        2,
+        32,
+        32,
+        64
+      ],
+      "h2d_payload_bytes": 131072,
+      "d2h_payload_bytes": 262144,
+      "baseline_chunk_capacity": 1,
+      "baseline_chunk_units": [
+        1,
+        1
+      ],
+      "baseline_chunk_count": 2
+    },
+    {
+      "id": "public-conv-2",
+      "seed": 4202,
+      "workload": {
+        "family": "conv",
+        "B": 4,
+        "Cin": 32,
+        "Cout": 64,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      },
+      "input_shape": [
+        4,
+        32,
+        64,
+        64
+      ],
+      "output_shape": [
+        4,
+        64,
+        64,
+        64
+      ],
+      "h2d_payload_bytes": 1048576,
+      "d2h_payload_bytes": 2097152,
+      "baseline_chunk_capacity": 1,
+      "baseline_chunk_units": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseline_chunk_count": 4
+    },
+    {
+      "id": "public-norm-0",
+      "seed": 4300,
+      "workload": {
+        "family": "norm",
+        "M": 1024,
+        "D": 128
+      },
+      "input_shape": [
+        1024,
+        128
+      ],
+      "output_shape": [
+        1024,
+        128
+      ],
+      "h2d_payload_bytes": 262144,
+      "d2h_payload_bytes": 262144,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        1024
+      ],
+      "baseline_chunk_count": 1
+    },
+    {
+      "id": "public-norm-1",
+      "seed": 4301,
+      "workload": {
+        "family": "norm",
+        "M": 4097,
+        "D": 512
+      },
+      "input_shape": [
+        4097,
+        512
+      ],
+      "output_shape": [
+        4097,
+        512
+      ],
+      "h2d_payload_bytes": 4195328,
+      "d2h_payload_bytes": 4195328,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        1
+      ],
+      "baseline_chunk_count": 2
+    },
+    {
+      "id": "public-norm-2",
+      "seed": 4302,
+      "workload": {
+        "family": "norm",
+        "M": 8192,
+        "D": 1024
+      },
+      "input_shape": [
+        8192,
+        1024
+      ],
+      "output_shape": [
+        8192,
+        1024
+      ],
+      "h2d_payload_bytes": 16777216,
+      "d2h_payload_bytes": 16777216,
+      "baseline_chunk_capacity": 4096,
+      "baseline_chunk_units": [
+        4096,
+        4096
+      ],
+      "baseline_chunk_count": 2
+    }
+  ]
+}

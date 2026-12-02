@@ -1,0 +1,174 @@
+{
+  "scope": "Independent CPU mathematical check of height tiling on all public P04 convolution cases.",
+  "source": "https://mlsys.github.io/projects/downloads/p04-public.zip",
+  "source_zip_sha256": "dd11ff777cc187c501cd5a3d37eef194dfbc6a5e54662c5974e073cf18d5a35b",
+  "environment": {
+    "torch": "2.15.0",
+    "device": "cpu",
+    "python": "3.12.13",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "torch_cpu_threads": 1
+  },
+  "reference": "Public make_inputs and run_pipeline, CPU FP32 convolution and ReLU, BF16 storage.",
+  "thresholds": {
+    "elementwise_failure": "abs(actual-ref) > 0.02 + 0.02*abs(ref)",
+    "tensor_failure": "norm(actual-ref)/norm(ref) > 0.02; max absolute error if ref norm is zero"
+  },
+  "rows": "Zero-based output height; counts sum over batch, output channels and width.",
+  "payload": "Analytical BF16 input bytes assuming each tile independently transfers its entire input, with both overlap rows counted across the two tiles. Outputs are cropped to owned rows. Reuse on the device can avoid resending overlap. No accelerator transfers or timing measured.",
+  "results": [
+    {
+      "id": "public-conv-0",
+      "seed": 4200,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 16,
+        "W": 16,
+        "kernel": 1
+      },
+      "input_shape_nchw": [
+        1,
+        8,
+        16,
+        16
+      ],
+      "output_shape_nchw": [
+        1,
+        16,
+        16,
+        16
+      ],
+      "output_elements": 4096,
+      "height_split": 8,
+      "zero_padding_at_seam": {
+        "violating_elements": 0,
+        "violations_per_output_row": {},
+        "unequal_bf16_elements": 0,
+        "max_absolute_error": 0.0,
+        "relative_l2": 0.0,
+        "relative_l2_passed": true,
+        "official_cpu_close": true
+      },
+      "real_neighbors_at_seam": {
+        "violating_elements": 0,
+        "violations_per_output_row": {},
+        "unequal_bf16_elements": 0,
+        "max_absolute_error": 0.0,
+        "relative_l2": 0.0,
+        "relative_l2_passed": true,
+        "official_cpu_close": true
+      },
+      "bf16_input_payload_bytes": 4096,
+      "duplicate_input_bytes_across_both_tiles_per_image": 0,
+      "duplicate_input_bytes_across_both_tiles_all_images": 0,
+      "tiled_halo_input_payload_bytes_all_images": 4096
+    },
+    {
+      "id": "public-conv-1",
+      "seed": 4201,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      },
+      "input_shape_nchw": [
+        2,
+        16,
+        32,
+        64
+      ],
+      "output_shape_nchw": [
+        2,
+        32,
+        32,
+        64
+      ],
+      "output_elements": 131072,
+      "height_split": 16,
+      "zero_padding_at_seam": {
+        "violating_elements": 2482,
+        "violations_per_output_row": {
+          "15": 1239,
+          "16": 1243
+        },
+        "unequal_bf16_elements": 2843,
+        "max_absolute_error": 0.69677734375,
+        "relative_l2": 0.06622865616768056,
+        "relative_l2_passed": false,
+        "official_cpu_close": false
+      },
+      "real_neighbors_at_seam": {
+        "violating_elements": 0,
+        "violations_per_output_row": {},
+        "unequal_bf16_elements": 0,
+        "max_absolute_error": 0.0,
+        "relative_l2": 0.0,
+        "relative_l2_passed": true,
+        "official_cpu_close": true
+      },
+      "bf16_input_payload_bytes": 131072,
+      "duplicate_input_bytes_across_both_tiles_per_image": 4096,
+      "duplicate_input_bytes_across_both_tiles_all_images": 8192,
+      "tiled_halo_input_payload_bytes_all_images": 139264
+    },
+    {
+      "id": "public-conv-2",
+      "seed": 4202,
+      "workload": {
+        "family": "conv",
+        "B": 4,
+        "Cin": 32,
+        "Cout": 64,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      },
+      "input_shape_nchw": [
+        4,
+        32,
+        64,
+        64
+      ],
+      "output_shape_nchw": [
+        4,
+        64,
+        64,
+        64
+      ],
+      "output_elements": 1048576,
+      "height_split": 32,
+      "zero_padding_at_seam": {
+        "violating_elements": 15297,
+        "violations_per_output_row": {
+          "31": 7649,
+          "32": 7648
+        },
+        "unequal_bf16_elements": 17693,
+        "max_absolute_error": 0.70703125,
+        "relative_l2": 0.050377618194260454,
+        "relative_l2_passed": false,
+        "official_cpu_close": false
+      },
+      "real_neighbors_at_seam": {
+        "violating_elements": 0,
+        "violations_per_output_row": {},
+        "unequal_bf16_elements": 0,
+        "max_absolute_error": 0.0,
+        "relative_l2": 0.0,
+        "relative_l2_passed": true,
+        "official_cpu_close": true
+      },
+      "bf16_input_payload_bytes": 1048576,
+      "duplicate_input_bytes_across_both_tiles_per_image": 8192,
+      "duplicate_input_bytes_across_both_tiles_all_images": 32768,
+      "tiled_halo_input_payload_bytes_all_images": 1081344
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "runtime": {
+    "python": "3.9.6",
+    "device": "CPU, Python standard library"
+  },
+  "package_url": "https://mlsys.github.io/projects/downloads/p06-public.zip",
+  "package_sha256": "d9cb4991512a005d450eec2c02d5136a9579d5a9391bd0d0937e577535350909",
+  "inputs_sha256": {
+    "p06/README.md": "00b79819fcde26dc267fcb10deacdca459f945a3b750c4bc466dbc6bd05daa59",
+    "p06/contract.json": "db6a51111fadaba3a766b22a032c0e34e18a53399f75b093e9cae4d4762bbf36",
+    "p06/generation.json": "ed93f58f4eccbdf8ac83a033a12f21645bae1fc4097b79feafa0a40fef836d06",
+    "p06/training_record.example.json": "36f8888f33d519fc17881f385893e7442ef15c8260f6acbc1c376394178576ba",
+    "p06/data/split_manifest.json": "40c1a90d21eb70d7555b7472b6385f2990a1bfe40adaf2924613d50b125884b8",
+    "p06/data/train.jsonl": "521d50d12b53d149b4c59e0f4f01c2d963545c0dcd18bd59b29bdc273c87f997",
+    "p06/data/dev.jsonl": "78b220148aaa3d084b0e614dfaf3e66b0587bdf53dc2819b1d5050d7bf735091",
+    "p06/data/test.jsonl": "5bfa9b6649c49a040cbfc1daa3b8b5b78cb3ff0d58ed0d4611b5beca678ec27e",
+    "p06/data/test_answers.jsonl": "25add38ca103a8b8e7a9e0fb878513d3c5ffcf16e7659d95f0305300aabd36f5",
+    "p06/evaluate.py": "bb6da0ef6d2101c1bccfb254db9f1ce961166e4848827ec1c41ad238d69d72df",
+    "common/models.lock.json": "c2e4a2b6c269c7289a34568f221314dd0e56a283fa2c659e538e3d31c44676d4",
+    "common/protocol.json": "734c60f7d69958e1afcb6ac27e7b909a90746b44d35993ca495f9bd58ecccdce",
+    "common/scoring.py": "0c4a157c4815355d43ffc6d9ca6f1171054d1519adeb108a3351d47200da3d8a"
+  },
+  "source_commit_in_manifest": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "generation": {
+    "max_input_tokens": 1024,
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "num_return_sequences": 1,
+    "tools": false,
+    "system_prompt": "Solve the mathematical problem. Show your reasoning and end with #### <number>.",
+    "overlength_input": "fail; do not silently truncate",
+    "checkpoint_selection": "development data only"
+  },
+  "partition_audit": {
+    "splits": {
+      "train": {
+        "rows": 512,
+        "manifest_count_matches": true,
+        "manifest_ids_match_in_order": true,
+        "excess_rows_over_unique_values": {
+          "id": 0,
+          "raw_question": 0,
+          "normalized_question": 0
+        },
+        "rows_with_answer_field": 512,
+        "parseable_reference_answers": 512,
+        "answers_with_nonempty_text_before_final_marker": 512
+      },
+      "dev": {
+        "rows": 64,
+        "manifest_count_matches": true,
+        "manifest_ids_match_in_order": true,
+        "excess_rows_over_unique_values": {
+          "id": 0,
+          "raw_question": 0,
+          "normalized_question": 0
+        },
+        "rows_with_answer_field": 64,
+        "parseable_reference_answers": 64,
+        "answers_with_nonempty_text_before_final_marker": 64
+      },
+      "test": {
+        "rows": 32,
+        "manifest_count_matches": true,
+        "manifest_ids_match_in_order": true,
+        "excess_rows_over_unique_values": {
+          "id": 0,
+          "raw_question": 0,
+          "normalized_question": 0
+        },
+        "rows_with_answer_field": 0
+      }
+    },
+    "pairwise_shared_distinct_values": {
+      "train_vs_dev": {
+        "id": 0,
+        "raw_question": 0,
+        "normalized_question": 0
+      },
+      "train_vs_test": {
+        "id": 0,
+        "raw_question": 0,
+        "normalized_question": 0
+      },
+      "dev_vs_test": {
+        "id": 0,
+        "raw_question": 0,
+        "normalized_question": 0
+      }
+    },
+    "text_normalization": "Unicode NFKC, casefold, split on whitespace, join with one space",
+    "test_key_rows": 32,
+    "test_key_unique_ids": 32,
+    "test_key_ids_equal_question_ids": true
+  },
+  "upstream": {
+    "train": {
+      "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/train.jsonl",
+      "sha256": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+      "rows": 7473,
+      "matches_at_zero_based_id_suffix": {
+        "train": {
+          "question_equal": 512,
+          "reference_answer_equal": 512
+        },
+        "dev": {
+          "question_equal": 64,
+          "reference_answer_equal": 64
+        }
+      }
+    },
+    "test": {
+      "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+      "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+      "rows": 1319,
+      "matches_at_zero_based_id_suffix": {
+        "test": {
+          "question_equal": 32
+        }
+      }
+    }
+  },
+  "evaluator_synthetic_checks": {
+    "number": [
+      {
+        "case": "last marker",
+        "synthetic_response": "#### 5\nrevised #### +4.2e1",
+        "parsed_decimal": "42"
+      },
+      {
+        "case": "signed decimal",
+        "synthetic_response": "result #### -.50",
+        "parsed_decimal": "-0.50"
+      },
+      {
+        "case": "thousands separator",
+        "synthetic_response": "result #### 1,234.00",
+        "parsed_decimal": "1234.00"
+      },
+      {
+        "case": "internal whitespace removed",
+        "synthetic_response": "result #### 4 2",
+        "parsed_decimal": "42"
+      },
+      {
+        "case": "trailing decimal point",
+        "synthetic_response": "result #### 42.",
+        "parsed_decimal": "42"
+      },
+      {
+        "case": "missing marker",
+        "synthetic_response": "result 42",
+        "parsed_decimal": null
+      },
+      {
+        "case": "trailing unit",
+        "synthetic_response": "result #### 42 apples",
+        "parsed_decimal": null
+      },
+      {
+        "case": "fraction",
+        "synthetic_response": "result #### 1/2",
+        "parsed_decimal": null
+      },
+      {
+        "case": "nonfinite",
+        "synthetic_response": "result #### NaN",
+        "parsed_decimal": null
+      },
+      {
+        "case": "empty last marker",
+        "synthetic_response": "#### 42\n#### ",
+        "parsed_decimal": null
+      },
+      {
+        "case": "non-string",
+        "synthetic_response": 42,
+        "parsed_decimal": null
+      }
+    ],
+    "fixed_denominator_synthetic_case": {
+      "required": 32,
+      "submitted": 4,
+      "correct": 2,
+      "accuracy": 0.0625
+    },
+    "rejected_synthetic_cases": {
+      "duplicate_prediction_id": "Unknown or duplicate prediction ID",
+      "unknown_prediction_id": "Unknown or duplicate prediction ID"
+    }
+  },
+  "exact_scoring": {
+    "official_scores_checked_per_workflow": 1089,
+    "one_correct_accuracy_step": "1/32",
+    "one_correct_accuracy_points": {
+      "public": 0.46875,
+      "hidden": 1.40625
+    },
+    "gains_when_artifact_checks_pass_and_RL_updates_are_genuine": [
+      {
+        "net_additional_correct": -1,
+        "L": "0",
+        "public_gain_points": 0.0,
+        "hidden_gain_points": 0.0
+      },
+      {
+        "net_additional_correct": 0,
+        "L": "0",
+        "public_gain_points": 0.0,
+        "hidden_gain_points": 0.0
+      },
+      {
+        "net_additional_correct": 1,
+        "L": "5/16",
+        "public_gain_points": 2.34375,
+        "hidden_gain_points": 7.03125
+      },
+      {
+        "net_additional_correct": 2,
+        "L": "5/8",
+        "public_gain_points": 4.6875,
+        "hidden_gain_points": 14.0625
+      },
+      {
+        "net_additional_correct": 3,
+        "L": "15/16",
+        "public_gain_points": 7.03125,
+        "hidden_gain_points": 21.09375
+      },
+      {
+        "net_additional_correct": 4,
+        "L": "1",
+        "public_gain_points": 7.5,
+        "hidden_gain_points": 22.5
+      },
+      {
+        "net_additional_correct": 5,
+        "L": "1",
+        "public_gain_points": 7.5,
+        "hidden_gain_points": 22.5
+      }
+    ],
+    "minimum_hidden_correct_for_bonus_if_other_completion_conditions_pass": "max(8, hidden_base_correct)",
+    "gain_saturation_requires": "net +4 correct, feasible only when baseline correct <= 28"
+  },
+  "group_reward_examples": {
+    "assumptions": "Hypothetical iid trials conditional on one prompt, binary correctness reward, group-mean centering. A constant reward group has zero centered task advantage.",
+    "probability_formula": "p**G + (1-p)**G",
+    "zero_variance_probability": [
+      {
+        "p": 0.1,
+        "G": 2,
+        "probability": 0.82
+      },
+      {
+        "p": 0.1,
+        "G": 4,
+        "probability": 0.6562
+      },
+      {
+        "p": 0.1,
+        "G": 8,
+        "probability": 0.43046722
+      },
+      {
+        "p": 0.5,
+        "G": 2,
+        "probability": 0.5
+      },
+      {
+        "p": 0.5,
+        "G": 4,
+        "probability": 0.125
+      },
+      {
+        "p": 0.5,
+        "G": 8,
+        "probability": 0.0078125
+      }
+    ],
+    "scope": "Analytical examples only. Prompt heterogeneity, dependent samples or additional reward terms change this calculation."
+  },
+  "uses_from_release_readme": {
+    "train": "Reference answers support reward computation for this workflow's training questions.",
+    "dev": "Held out from updates and used for checkpoint selection.",
+    "test": "Held out for final initial/final checkpoint evaluation under fixed generation settings.",
+    "hidden": "Independently train from the same pinned starting model on a new, disjoint split."
+  },
+  "limits": [
+    "ID and exact/normalized-text equality do not establish statistical independence or rule out paraphrases, shared templates, or pretraining exposure.",
+    "The hidden split and its disjointness were unavailable for local verification.",
+    "The real test key contributed only file hash and ID coverage. Synthetic inputs alone were passed to the official evaluator.",
+    "No model loading, generation, training, checkpoint, empirical reward, accuracy, accelerator timing, or official score was produced."
+  ]
+}
