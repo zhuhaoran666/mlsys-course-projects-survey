@@ -12,6 +12,8 @@ for path in sorted(root.glob('*p2*.json')):
         group = [r for r in rows if r['id'].startswith(split)]
         print(' ', split, 'count', len(group), 'visible', sum(r['visible_pass'] for r in group),
               'independent', sum(bool(r.get('independent_pass')) for r in group))
+transfer = json.loads((root / 'acp-transfer-7b.json').read_text())['tasks']
+print('acp-transfer-7b', [(r['id'], r['visible_pass'], r['independent_pass']) for r in transfer])
 for run in sorted(root.glob('*p4')):
     print(run.name)
     for name in ('cases.json', 'additional_cases.json', 'second_mix.json'):

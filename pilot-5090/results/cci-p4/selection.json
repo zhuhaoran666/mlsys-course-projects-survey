@@ -1,0 +1,219 @@
+{
+  "choices": {
+    "matrix": "pipeline_8192",
+    "conv": "pipeline_8192",
+    "norm": "pipeline_8192"
+  },
+  "tuning": [
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "matrix",
+        "M": 2305,
+        "K": 256,
+        "N": 256
+      },
+      "passed": true,
+      "speedup": 2.196743666715478
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "matrix",
+        "M": 2305,
+        "K": 256,
+        "N": 256
+      },
+      "passed": true,
+      "speedup": 3.249817216821468
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "matrix",
+        "M": 2305,
+        "K": 256,
+        "N": 256
+      },
+      "passed": true,
+      "speedup": 4.504720079575099
+    },
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "matrix",
+        "M": 12543,
+        "K": 512,
+        "N": 512
+      },
+      "passed": true,
+      "speedup": 0.9944897410626288
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "matrix",
+        "M": 12543,
+        "K": 512,
+        "N": 512
+      },
+      "passed": true,
+      "speedup": 1.9109263688937466
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "matrix",
+        "M": 12543,
+        "K": 512,
+        "N": 512
+      },
+      "passed": true,
+      "speedup": 2.38904433921653
+    },
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 32,
+        "Cout": 32,
+        "H": 64,
+        "W": 32,
+        "kernel": 1
+      },
+      "passed": true,
+      "speedup": 1.2619845384946557
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 32,
+        "Cout": 32,
+        "H": 64,
+        "W": 32,
+        "kernel": 1
+      },
+      "passed": true,
+      "speedup": 3.4252400548696844
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 32,
+        "Cout": 32,
+        "H": 64,
+        "W": 32,
+        "kernel": 1
+      },
+      "passed": true,
+      "speedup": 3.6450583910034604
+    },
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "conv",
+        "B": 4,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      },
+      "passed": true,
+      "speedup": 1.3868520460872378
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "conv",
+        "B": 4,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      },
+      "passed": true,
+      "speedup": 5.879538615847543
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "conv",
+        "B": 4,
+        "Cin": 16,
+        "Cout": 32,
+        "H": 64,
+        "W": 64,
+        "kernel": 3
+      },
+      "passed": true,
+      "speedup": 6.400385791235988
+    },
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "norm",
+        "M": 3201,
+        "D": 256
+      },
+      "passed": true,
+      "speedup": 1.0208146891445038
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "norm",
+        "M": 3201,
+        "D": 256
+      },
+      "passed": true,
+      "speedup": 4.857131113851213
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "norm",
+        "M": 3201,
+        "D": 256
+      },
+      "passed": true,
+      "speedup": 5.740614798694233
+    },
+    {
+      "name": "pipeline_0",
+      "workload": {
+        "family": "norm",
+        "M": 13313,
+        "D": 512
+      },
+      "passed": true,
+      "speedup": 0.9773678380827712
+    },
+    {
+      "name": "pipeline_2048",
+      "workload": {
+        "family": "norm",
+        "M": 13313,
+        "D": 512
+      },
+      "passed": true,
+      "speedup": 2.2499953638167534
+    },
+    {
+      "name": "pipeline_8192",
+      "workload": {
+        "family": "norm",
+        "M": 13313,
+        "D": 512
+      },
+      "passed": true,
+      "speedup": 2.610139835066332
+    }
+  ]
+}

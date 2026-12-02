@@ -1,0 +1,296 @@
+{
+  "elapsed_seconds": 121.09517112001777,
+  "tasks": [
+    {
+      "id": "public-000",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 39,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 2.305845607072115,
+      "independent_pass": true
+    },
+    {
+      "id": "public-001",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 45,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 2.0504711903631687,
+      "independent_pass": true
+    },
+    {
+      "id": "public-002",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 42,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.9193737357854843,
+      "independent_pass": true
+    },
+    {
+      "id": "public-003",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 23,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.1448044069111347,
+      "independent_pass": true
+    },
+    {
+      "id": "public-004",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 45,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.7737874314188957,
+      "independent_pass": true
+    },
+    {
+      "id": "public-005",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 36,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.691973488777876,
+      "independent_pass": true
+    },
+    {
+      "id": "public-006",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 21,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.0530389733612537,
+      "independent_pass": true
+    },
+    {
+      "id": "public-007",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 99,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 2.0860032327473164,
+      "independent_pass": true
+    },
+    {
+      "id": "public-008",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 86,
+          "visible_pass": false
+        },
+        {
+          "attempt": 2,
+          "generated_tokens": 77,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 5.059083513915539,
+      "independent_pass": true
+    },
+    {
+      "id": "public-009",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 73,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.2505899034440517,
+      "independent_pass": true
+    },
+    {
+      "id": "public-010",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 60,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.0762093625962734,
+      "independent_pass": true
+    },
+    {
+      "id": "public-011",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 60,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.0491990968585014,
+      "independent_pass": true
+    },
+    {
+      "id": "public-012",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 39,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 0.7509697340428829,
+      "independent_pass": true
+    },
+    {
+      "id": "public-013",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 62,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.0240918844938278,
+      "independent_pass": true
+    },
+    {
+      "id": "public-014",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 51,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.0926140248775482,
+      "independent_pass": true
+    },
+    {
+      "id": "public-015",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 69,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.1274802349507809,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-function-windows",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 70,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 2.7223073840141296,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-function-wrap",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 93,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 3.0943571478128433,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-config-tiers",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 96,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.5048576518893242,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-config-layer",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 140,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 2.1050462052226067,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-state-batches",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 103,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.7753219082951546,
+      "independent_pass": true
+    },
+    {
+      "id": "probe-state-undo",
+      "attempts": [
+        {
+          "attempt": 1,
+          "generated_tokens": 100,
+          "visible_pass": true
+        }
+      ],
+      "visible_pass": true,
+      "seconds": 1.5105369612574577,
+      "independent_pass": true
+    }
+  ]
+}
