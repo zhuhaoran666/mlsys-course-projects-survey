@@ -1,0 +1,20 @@
+{
+  "id": "holdout-006",
+  "category": "log",
+  "description": "For each delivery event record the newest revision for its parcel. Repeated notices for an equal revision are ignored. A cancel tombstone must still advance the stored revision so older messages cannot resurrect the delivery. Return the live parcel destinations.",
+  "expected_behavior": "For each delivery event record the newest revision for its parcel. Repeated notices for an equal revision are ignored. A cancel tombstone must still advance the stored revision so older messages cannot resurrect the delivery. Return the live parcel destinations.",
+  "editable_paths": [
+    "src/notices.py",
+    "src/postal.py",
+    "src/registry.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "postal.mailbag"
+}

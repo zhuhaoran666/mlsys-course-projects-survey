@@ -1,0 +1,19 @@
+{
+  "id": "holdout-037",
+  "category": "log",
+  "description": "Simulate a round-robin process queue with fixed positive quantum. Each round processes the next item; completed jobs leave the queue, incomplete jobs go to its back. Return completion order. Zero-length jobs finish on first visit.",
+  "expected_behavior": "Simulate a round-robin process queue with fixed positive quantum. Each round processes the next item; completed jobs leave the queue, incomplete jobs go to its back. Return completion order. Zero-length jobs finish on first visit.",
+  "editable_paths": [
+    "src/scheduler.py",
+    "src/slot.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "scheduler.cycle_jobs"
+}

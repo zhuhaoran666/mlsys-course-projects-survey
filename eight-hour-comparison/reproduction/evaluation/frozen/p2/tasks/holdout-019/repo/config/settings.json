@@ -1,0 +1,9 @@
+{
+  "defaults": {
+    "town": "E",
+    "agent": "Ann"
+  },
+  "templates": {
+    "notice": "{town}/{agent}"
+  }
+}

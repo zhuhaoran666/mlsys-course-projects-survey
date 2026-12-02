@@ -1,0 +1,20 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(month_step(*('2023-12-31', 2)),'2024-02-29')
+AssertionError: '2024-02-28' != '2024-02-29'
+- 2024-02-28
+?          ^
++ 2024-02-29
+?          ^
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

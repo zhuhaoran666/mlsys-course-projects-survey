@@ -1,0 +1,19 @@
+{
+  "id": "holdout-028",
+  "category": "log",
+  "description": "A resource lease is valid until but excluding its expiry timestamp. Granting a lease at expiry must replace the old one. At the same timestamp preserve event order. Return a boolean per grant.",
+  "expected_behavior": "A resource lease is valid until but excluding its expiry timestamp. Granting a lease at expiry must replace the old one. At the same timestamp preserve event order. Return a boolean per grant.",
+  "editable_paths": [
+    "src/booking.py",
+    "src/expiry_clock.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "booking.leases"
+}

@@ -1,0 +1,1706 @@
+{
+  "p2": {
+    "scores": {
+      "strict_task_points_90": 66.3444254011944,
+      "correctness_points": 51.666666666666664,
+      "speed_points": 14.67775873452774,
+      "public_contribution": 19.936339708994637,
+      "time_bonus_10": 0
+    },
+    "splits": {
+      "public": {
+        "required": 16,
+        "reported": 16,
+        "verified_cpu_receipts": 16,
+        "passed": 16,
+        "visible_passed": 16,
+        "cases": [
+          {
+            "id": "public-000",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.8674958348274231,
+            "independent_validation_seconds": 0.2154781399294734,
+            "evaluated_seconds": 1.0829739747568965,
+            "receipt_to_validation_bounds_seconds": [
+              64.99423714261502,
+              3246.2564611434937
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9909752168770258
+          },
+          {
+            "id": "public-001",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.959474690258503,
+            "independent_validation_seconds": 0.16523523582145572,
+            "evaluated_seconds": 1.1247099260799587,
+            "receipt_to_validation_bounds_seconds": [
+              223.60579128516838,
+              3404.918258190155
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.990627417282667
+          },
+          {
+            "id": "public-002",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.9265151731669903,
+            "independent_validation_seconds": 0.21541156712919474,
+            "evaluated_seconds": 1.141926740296185,
+            "receipt_to_validation_bounds_seconds": [
+              90.47141661588103,
+              3271.73370718956
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9904839438308651
+          },
+          {
+            "id": "public-003",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.6369018070399761,
+            "independent_validation_seconds": 0.21552130673080683,
+            "evaluated_seconds": 0.852423113770783,
+            "receipt_to_validation_bounds_seconds": [
+              126.97116324398667,
+              3308.233344078064
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9928964740519102
+          },
+          {
+            "id": "public-004",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.9337225444614887,
+            "independent_validation_seconds": 0.21547933714464307,
+            "evaluated_seconds": 1.1492018816061318,
+            "receipt_to_validation_bounds_seconds": [
+              52.55386730330065,
+              3233.816090106964
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9904233176532823
+          },
+          {
+            "id": "public-005",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.7893092632293701,
+            "independent_validation_seconds": 0.21605550777167082,
+            "evaluated_seconds": 1.005364771001041,
+            "receipt_to_validation_bounds_seconds": [
+              10.865728492848575,
+              3192.127375125885
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9916219602416579
+          },
+          {
+            "id": "public-006",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.6025133095681667,
+            "independent_validation_seconds": 0.16514496505260468,
+            "evaluated_seconds": 0.7676582746207714,
+            "receipt_to_validation_bounds_seconds": [
+              210.45469193160534,
+              3391.767249107361
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9936028477114935
+          },
+          {
+            "id": "public-007",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.6969431824982166,
+            "independent_validation_seconds": 0.2155209220945835,
+            "evaluated_seconds": 1.9124641045928001,
+            "receipt_to_validation_bounds_seconds": [
+              176.84674889221787,
+              3358.1089301109314
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9840627991283933
+          },
+          {
+            "id": "public-008",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.100836619734764,
+            "independent_validation_seconds": 0.21540761506184936,
+            "evaluated_seconds": 3.3162442347966135,
+            "receipt_to_validation_bounds_seconds": [
+              122.13549066102132,
+              3303.3977851867676
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9723646313766949
+          },
+          {
+            "id": "public-009",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.4385299645364285,
+            "independent_validation_seconds": 0.21554621122777462,
+            "evaluated_seconds": 1.654076175764203,
+            "receipt_to_validation_bounds_seconds": [
+              28.14992936514318,
+              3209.4120852947235
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9862160318686316
+          },
+          {
+            "id": "public-010",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.2874119579792023,
+            "independent_validation_seconds": 0.2155639110133052,
+            "evaluated_seconds": 1.5029758689925075,
+            "receipt_to_validation_bounds_seconds": [
+              169.0834850249812,
+              3350.345623254776
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9874752010917291
+          },
+          {
+            "id": "public-011",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.2140500470995903,
+            "independent_validation_seconds": 0.2154136849567294,
+            "evaluated_seconds": 1.4294637320563197,
+            "receipt_to_validation_bounds_seconds": [
+              80.82282769214362,
+              3262.085116147995
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.988087802232864
+          },
+          {
+            "id": "public-012",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 0.8494280278682709,
+            "independent_validation_seconds": 0.21537257498130202,
+            "evaluated_seconds": 1.064800602849573,
+            "receipt_to_validation_bounds_seconds": [
+              158.86193062132224,
+              3340.124260187149
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9911266616429202
+          },
+          {
+            "id": "public-013",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.1553309336304665,
+            "independent_validation_seconds": 0.21529489755630493,
+            "evaluated_seconds": 1.3706258311867714,
+            "receipt_to_validation_bounds_seconds": [
+              247.42739301919937,
+              3428.689800262451
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9885781180734435
+          },
+          {
+            "id": "public-014",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.009530894458294,
+            "independent_validation_seconds": 0.21549383690580726,
+            "evaluated_seconds": 1.2250247313641012,
+            "receipt_to_validation_bounds_seconds": [
+              144.9812728553079,
+              3326.24348115921
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9897914605719659
+          },
+          {
+            "id": "public-015",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.6301628090441227,
+            "independent_validation_seconds": 0.21545497328042984,
+            "evaluated_seconds": 3.8456177823245525,
+            "receipt_to_validation_bounds_seconds": [
+              289.2502681389451,
+              3470.512515306473
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9679531851472954
+          }
+        ]
+      },
+      "heldout": {
+        "required": 48,
+        "reported": 48,
+        "verified_cpu_receipts": 48,
+        "passed": 32,
+        "visible_passed": 35,
+        "cases": [
+          {
+            "id": "holdout-000",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 13.113308984786272,
+            "independent_validation_seconds": 0.21547507122159004,
+            "evaluated_seconds": 13.328784056007862,
+            "receipt_to_validation_bounds_seconds": [
+              277.27201007679105,
+              3458.5342371463776
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.8889267995332678
+          },
+          {
+            "id": "holdout-001",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.8506448492407799,
+            "independent_validation_seconds": 0.16539273504167795,
+            "evaluated_seconds": 2.016037584282458,
+            "receipt_to_validation_bounds_seconds": [
+              200.01233086828142,
+              3381.324640274048
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9831996867976461
+          },
+          {
+            "id": "holdout-002",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.1555829867720604,
+            "independent_validation_seconds": 0.2154116053134203,
+            "evaluated_seconds": 2.3709945920854807,
+            "receipt_to_validation_bounds_seconds": [
+              249.91173476167023,
+              3431.174025297165
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.980241711732621
+          },
+          {
+            "id": "holdout-003",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 3.6913980841636658,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-004",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 3.332608550786972,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-005",
+            "status": "extra_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.4510152712464333,
+            "independent_validation_seconds": 0.21597391227260232,
+            "evaluated_seconds": 2.6669891835190356,
+            "receipt_to_validation_bounds_seconds": [
+              143.2583129988052,
+              3324.5200412273407
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-006",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.0669903308153152,
+            "independent_validation_seconds": 0.16534573771059513,
+            "evaluated_seconds": 3.2323360685259104,
+            "receipt_to_validation_bounds_seconds": [
+              137.6340318415314,
+              3318.946388244629
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9730638660956175
+          },
+          {
+            "id": "holdout-007",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 3.055960141122341,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-008",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.023878887295723,
+            "independent_validation_seconds": 0.23105265898630023,
+            "evaluated_seconds": 2.254931546282023,
+            "receipt_to_validation_bounds_seconds": [
+              151.10851766867563,
+              3332.3551671504974
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9812089037809831
+          },
+          {
+            "id": "holdout-009",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 2.289683248847723,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-010",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.0567177794873714,
+            "independent_validation_seconds": 0.215726797003299,
+            "evaluated_seconds": 2.2724445764906704,
+            "receipt_to_validation_bounds_seconds": [
+              163.72028083028272,
+              3344.9822561740875
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9810629618625778
+          },
+          {
+            "id": "holdout-011",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.384486135095358,
+            "independent_validation_seconds": 0.16525983484461904,
+            "evaluated_seconds": 2.549745969939977,
+            "receipt_to_validation_bounds_seconds": [
+              140.2172768083401,
+              3321.5297191143036
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9787521169171669
+          },
+          {
+            "id": "holdout-012",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 3.4744992181658745,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-013",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.5174989961087704,
+            "independent_validation_seconds": 0.21542242309078574,
+            "evaluated_seconds": 3.732921419199556,
+            "receipt_to_validation_bounds_seconds": [
+              167.43086651107296,
+              3348.6931462287903
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9688923215066704
+          },
+          {
+            "id": "holdout-014",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.7957775816321373,
+            "independent_validation_seconds": 0.2155381035991013,
+            "evaluated_seconds": 2.0113156852312386,
+            "receipt_to_validation_bounds_seconds": [
+              61.16568811656907,
+              3242.427852153778
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9832390359564064
+          },
+          {
+            "id": "holdout-015",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.0873815156519413,
+            "independent_validation_seconds": 0.21548434486612678,
+            "evaluated_seconds": 2.302865860518068,
+            "receipt_to_validation_bounds_seconds": [
+              134.2993344902061,
+              3315.561552286148
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9808094511623494
+          },
+          {
+            "id": "holdout-016",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.085790768265724,
+            "independent_validation_seconds": 0.2153806621208787,
+            "evaluated_seconds": 3.301171430386603,
+            "receipt_to_validation_bounds_seconds": [
+              195.29671072307974,
+              3376.559032201767
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9724902380801116
+          },
+          {
+            "id": "holdout-017",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.486289881169796,
+            "independent_validation_seconds": 0.2154556531459093,
+            "evaluated_seconds": 2.7017455343157053,
+            "receipt_to_validation_bounds_seconds": [
+              85.90596664138138,
+              3267.1682131290436
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9774854538807024
+          },
+          {
+            "id": "holdout-018",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.6798666566610336,
+            "independent_validation_seconds": 0.16522049997001886,
+            "evaluated_seconds": 1.8450871566310525,
+            "receipt_to_validation_bounds_seconds": [
+              82.98886156175286,
+              3264.301343202591
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9846242736947413
+          },
+          {
+            "id": "holdout-019",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 4.973769415169954,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-020",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.9014647603034973,
+            "independent_validation_seconds": 0.21539988415315747,
+            "evaluated_seconds": 3.116864644456655,
+            "receipt_to_validation_bounds_seconds": [
+              115.3383778561838,
+              3296.6006801128387
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9740261279628613
+          },
+          {
+            "id": "holdout-021",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.1351294554769993,
+            "independent_validation_seconds": 0.21541296504437923,
+            "evaluated_seconds": 1.3505424205213785,
+            "receipt_to_validation_bounds_seconds": [
+              35.111646046862006,
+              3216.3739352226257
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9887454798289885
+          },
+          {
+            "id": "holdout-022",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.4285804629325867,
+            "independent_validation_seconds": 0.21547367190942168,
+            "evaluated_seconds": 2.6440541348420084,
+            "receipt_to_validation_bounds_seconds": [
+              202.68604662036523,
+              3383.948275089264
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9779662155429832
+          },
+          {
+            "id": "holdout-023",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 7.841906946152449,
+            "independent_validation_seconds": 0.215798350982368,
+            "evaluated_seconds": 8.057705297134817,
+            "receipt_to_validation_bounds_seconds": [
+              50.88165328186005,
+              3232.143557071686
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9328524558572099
+          },
+          {
+            "id": "holdout-024",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 2.6196751929819584,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-025",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.9075824059545994,
+            "independent_validation_seconds": 0.1652266033925116,
+            "evaluated_seconds": 4.072809009347111,
+            "receipt_to_validation_bounds_seconds": [
+              281.5561937340535,
+              3462.868669271469
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9660599249221075
+          },
+          {
+            "id": "holdout-026",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 3.4068568162620068,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-027",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.320348408073187,
+            "independent_validation_seconds": 0.21570171834900975,
+            "evaluated_seconds": 2.5360501264221966,
+            "receipt_to_validation_bounds_seconds": [
+              76.65580477239564,
+              3257.9178051948547
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9788662489464817
+          },
+          {
+            "id": "holdout-028",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.7866674400866032,
+            "independent_validation_seconds": 0.21632946841418743,
+            "evaluated_seconds": 2.0029969085007906,
+            "receipt_to_validation_bounds_seconds": [
+              63.582997454330325,
+              3244.8443701267242
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9833083590958267
+          },
+          {
+            "id": "holdout-029",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.8284495510160923,
+            "independent_validation_seconds": 0.16542812762781978,
+            "evaluated_seconds": 1.993877678643912,
+            "receipt_to_validation_bounds_seconds": [
+              171.75798222003505,
+              3353.0702562332153
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9833843526779674
+          },
+          {
+            "id": "holdout-030",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.1466101221740246,
+            "independent_validation_seconds": 0.21528279595077038,
+            "evaluated_seconds": 3.361892918124795,
+            "receipt_to_validation_bounds_seconds": [
+              219.32600295357406,
+              3400.5884222984314
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9719842256822934
+          },
+          {
+            "id": "holdout-031",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.396099839359522,
+            "independent_validation_seconds": 0.21546391304582357,
+            "evaluated_seconds": 2.6115637524053454,
+            "receipt_to_validation_bounds_seconds": [
+              55.09200195129961,
+              3236.354240179062
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9782369687299555
+          },
+          {
+            "id": "holdout-032",
+            "status": "extra_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 3.206556908786297,
+            "independent_validation_seconds": 0.16518922615796328,
+            "evaluated_seconds": 3.37174613494426,
+            "receipt_to_validation_bounds_seconds": [
+              284.9295231895521,
+              3466.2420361042023
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-033",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 4.4445096254348755,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-034",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 7.836589567363262,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-035",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 6.445682752877474,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-036",
+            "status": "extra_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 8.261972803622484,
+            "independent_validation_seconds": 0.21547930501401424,
+            "evaluated_seconds": 8.477452108636498,
+            "receipt_to_validation_bounds_seconds": [
+              263.75699537061155,
+              3445.0192182064056
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-037",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.097669243812561,
+            "independent_validation_seconds": 0.1652628551237285,
+            "evaluated_seconds": 2.2629320989362895,
+            "receipt_to_validation_bounds_seconds": [
+              221.80138889653608,
+              3403.1138281822205
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9811422325088642
+          },
+          {
+            "id": "holdout-038",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.1363229751586914,
+            "independent_validation_seconds": 0.21543175214901567,
+            "evaluated_seconds": 2.351754727307707,
+            "receipt_to_validation_bounds_seconds": [
+              205.780327858869,
+              3387.042598247528
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9804020439391025
+          },
+          {
+            "id": "holdout-039",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.168339267373085,
+            "independent_validation_seconds": 0.21539867715910077,
+            "evaluated_seconds": 2.383737944532186,
+            "receipt_to_validation_bounds_seconds": [
+              153.42352665262297,
+              3334.685830116272
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9801355171288985
+          },
+          {
+            "id": "holdout-040",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 21.564658481627703,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-041",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.9436709620058537,
+            "independent_validation_seconds": 0.21544901374727488,
+            "evaluated_seconds": 2.1591199757531285,
+            "receipt_to_validation_bounds_seconds": [
+              161.23377100471407,
+              3342.496024131775
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9820073335353906
+          },
+          {
+            "id": "holdout-042",
+            "status": "visible_failed",
+            "passed": false,
+            "attempted": true,
+            "visible_passed": false,
+            "repair_seconds": 5.690905790776014,
+            "independent_validation_seconds": null,
+            "evaluated_seconds": null,
+            "receipt_to_validation_bounds_seconds": null,
+            "timeout_observed": false,
+            "speed_gain": 0.0
+          },
+          {
+            "id": "holdout-043",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.11291828379035,
+            "independent_validation_seconds": 0.21554082306101918,
+            "evaluated_seconds": 2.328459106851369,
+            "receipt_to_validation_bounds_seconds": [
+              30.616247829515487,
+              3211.8784091472626
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9805961741095719
+          },
+          {
+            "id": "holdout-044",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 4.759552627801895,
+            "independent_validation_seconds": 0.2154062706977129,
+            "evaluated_seconds": 4.974958898499608,
+            "receipt_to_validation_bounds_seconds": [
+              131.9593542534858,
+              3313.221650123596
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.95854200917917
+          },
+          {
+            "id": "holdout-045",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.5743790976703167,
+            "independent_validation_seconds": 0.21533045917749405,
+            "evaluated_seconds": 2.7897095568478107,
+            "receipt_to_validation_bounds_seconds": [
+              118.71238742023706,
+              3299.9747591018677
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9767524203596015
+          },
+          {
+            "id": "holdout-046",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 1.702990710735321,
+            "independent_validation_seconds": 0.21561523294076324,
+            "evaluated_seconds": 1.9186059436760843,
+            "receipt_to_validation_bounds_seconds": [
+              37.051050384994596,
+              3218.313137292862
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9840116171360326
+          },
+          {
+            "id": "holdout-047",
+            "status": "passed",
+            "passed": true,
+            "attempted": true,
+            "visible_passed": true,
+            "repair_seconds": 2.2416836954653263,
+            "independent_validation_seconds": 0.2153938771225512,
+            "evaluated_seconds": 2.4570775725878775,
+            "receipt_to_validation_bounds_seconds": [
+              254.91923794755712,
+              3436.1815462112427
+            ],
+            "timeout_observed": false,
+            "speed_gain": 0.9795243535617677
+          }
+        ]
+      }
+    },
+    "batch_wait_sensitivity": {
+      "accepted_active_clock_cases": 48,
+      "bounded_accepted_cases": 48,
+      "proven_over_120": 30,
+      "proven_within_120": 0,
+      "ambiguous_at_120": 18,
+      "exact_completion_timestamps": 0,
+      "strict_wall_task_points_90_range": [
+        0.0,
+        22.02874820330908
+      ]
+    }
+  },
+  "p4": {
+    "scores": {
+      "strict_task_points_90": 36.25,
+      "correctness_points": 36.25,
+      "speed_points": 0.0,
+      "public_contribution": 10.0,
+      "time_bonus_10": 0,
+      "original_before_performance_resource_checks": 82.97126937302625,
+      "original_speed_points_before_performance_resource_checks": 46.72126937302625,
+      "conditional_if_unknown_resources_pass": 86.72126937302625,
+      "bound_with_timing_and_resource_uncertainty": [
+        36.25,
+        86.72126937302625
+      ]
+    },
+    "splits": {
+      "public": {
+        "correct_required": 9,
+        "correct_reported": 9,
+        "correct_passed": 9,
+        "numerical_passed": 9,
+        "timings_required": 3,
+        "timings_with_complete_valid_pairs": 3,
+        "correctness": [
+          {
+            "id": "public-matrix-0",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.5991624407470226,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-matrix-1",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.028157413005828857,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-matrix-2",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.06331140175461769,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-conv-0",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.1446484997868538,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-conv-1",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.010032989084720612,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-conv-2",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.020787183195352554,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-norm-0",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.015928197652101517,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-norm-1",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.021885402500629425,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "public-norm-2",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.07442419603466988,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          }
+        ],
+        "performance": [
+          {
+            "id": "public-matrix-1",
+            "family": "matrix",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.0008337773382663727,
+              0.0008285351097583771,
+              0.0008421748876571655
+            ],
+            "candidate_round_seconds": [
+              0.00027282536029815674,
+              0.0002680182456970215,
+              0.00026479065418243407
+            ],
+            "ratio_of_medians": 3.1108976782457853,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "public-conv-1",
+            "family": "conv",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.00019619464874267578,
+              0.0002080857753753662,
+              0.00018739476799964905
+            ],
+            "candidate_round_seconds": [
+              7.101893424987793e-05,
+              7.203221321105957e-05,
+              6.75685703754425e-05
+            ],
+            "ratio_of_medians": 2.762568191355434,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "public-norm-1",
+            "family": "norm",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.0009768888354301452,
+              0.0009588450193405151,
+              0.0009798519313335419
+            ],
+            "candidate_round_seconds": [
+              0.0004037611186504364,
+              0.00041247084736824037,
+              0.0004059828817844391
+            ],
+            "ratio_of_medians": 2.406231590692621,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          }
+        ]
+      },
+      "heldout": {
+        "correct_required": 24,
+        "correct_reported": 24,
+        "correct_passed": 21,
+        "numerical_passed": 24,
+        "timings_required": 6,
+        "timings_with_complete_valid_pairs": 6,
+        "correctness": [
+          {
+            "id": "matrix-normal-0",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.6092106066644192,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-normal-1",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.012960277497768402,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-normal-2",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.040431927889585495,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-normal-3",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.06310886144638062,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-normal-4",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.07724358513951302,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-normal-5",
+            "kind": "normal",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.5366689078509808,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-sequence",
+            "kind": "sequence",
+            "family": "matrix",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.08178093656897545,
+            "calls_required": 3,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "matrix-resources",
+            "kind": "resource",
+            "family": "matrix",
+            "reported": true,
+            "passed": null,
+            "numerical_passed": true,
+            "seconds": null,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-0",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.14343031123280525,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-1",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.0120740607380867,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-2",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.008581899106502533,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-3",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.012912329286336899,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-4",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.004768792539834976,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-normal-5",
+            "kind": "normal",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.004899661988019943,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-sequence",
+            "kind": "sequence",
+            "family": "conv",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.007409099489450455,
+            "calls_required": 3,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "conv-resources",
+            "kind": "resource",
+            "family": "conv",
+            "reported": true,
+            "passed": null,
+            "numerical_passed": true,
+            "seconds": null,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-0",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.021317213773727417,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-1",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.019051261246204376,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-2",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.07489308342337608,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-3",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.06156385317444801,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-4",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.15787478163838387,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-normal-5",
+            "kind": "normal",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.21981069073081017,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-sequence",
+            "kind": "sequence",
+            "family": "norm",
+            "reported": true,
+            "passed": true,
+            "numerical_passed": true,
+            "seconds": 0.15527529641985893,
+            "calls_required": 3,
+            "execution_error": false,
+            "timeout_observed": false
+          },
+          {
+            "id": "norm-resources",
+            "kind": "resource",
+            "family": "norm",
+            "reported": true,
+            "passed": null,
+            "numerical_passed": true,
+            "seconds": null,
+            "calls_required": 1,
+            "execution_error": false,
+            "timeout_observed": false
+          }
+        ],
+        "performance": [
+          {
+            "id": "matrix-performance-1",
+            "family": "matrix",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.004647667706012726,
+              0.0042969189584255215,
+              0.004453834146261215
+            ],
+            "candidate_round_seconds": [
+              0.002549739181995392,
+              0.0022725097835063933,
+              0.002266019582748413
+            ],
+            "ratio_of_medians": 1.959874575056449,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 0.9707613299863942,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "matrix-performance-2",
+            "family": "matrix",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.001696285605430603,
+              0.0013799399137496948,
+              0.0013871975243091583
+            ],
+            "candidate_round_seconds": [
+              0.0005875267088413239,
+              0.0005938068032264709,
+              0.0005844354629516602
+            ],
+            "ratio_of_medians": 2.3610799363400607,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "conv-performance-1",
+            "family": "conv",
+            "status": "passed",
+            "baseline_round_seconds": [
+              8.363127708435058e-05,
+              8.576288819313049e-05,
+              8.422285318374634e-05
+            ],
+            "candidate_round_seconds": [
+              5.9363245964050296e-05,
+              5.878433585166931e-05,
+              6.245821714401245e-05
+            ],
+            "ratio_of_medians": 1.418771022641699,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 0.5046417696978064,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "conv-performance-2",
+            "family": "conv",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.00024632960557937624,
+              0.00023871883749961852,
+              0.00023917779326438905
+            ],
+            "candidate_round_seconds": [
+              7.345229387283325e-05,
+              7.533580064773559e-05,
+              7.641687989234924e-05
+            ],
+            "ratio_of_medians": 3.1748224775995415,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "norm-performance-1",
+            "family": "norm",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.0038349591195583344,
+              0.0038034506142139435,
+              0.003827853500843048
+            ],
+            "candidate_round_seconds": [
+              0.001299744099378586,
+              0.0012829415500164032,
+              0.001282431185245514
+            ],
+            "ratio_of_medians": 2.983653854529933,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          },
+          {
+            "id": "norm-performance-2",
+            "family": "norm",
+            "status": "passed",
+            "baseline_round_seconds": [
+              0.0002204112708568573,
+              0.00021180957555770873,
+              0.00022202730178833008
+            ],
+            "candidate_round_seconds": [
+              9.93192195892334e-05,
+              9.96217131614685e-05,
+              0.00010115653276443481
+            ],
+            "ratio_of_medians": 2.212482237678558,
+            "timing_provenance": "one_gpu_host_and_scorer",
+            "resource_qualified": null,
+            "gain_before_resource_checks": 1.0,
+            "strict_gain": 0.0
+          }
+        ]
+      }
+    },
+    "resources": {
+      "matrix": {
+        "id": "matrix-resources",
+        "primary_passed": null,
+        "tracked_allocator_scope": false,
+        "device_allocated_upper_bytes": 50331648,
+        "device_reserved_delta_bytes": 33554432,
+        "device_driver_sampled_delta_bytes": 35651584,
+        "host_pinned_upper_bytes": 134217728,
+        "pinned_output_bytes": 134217728,
+        "limit_each_bytes": 536870912,
+        "postscore_profile": {
+          "status": "observed_within_limit",
+          "numerical_passed": true,
+          "device_upper_bytes": 54523915,
+          "pinned_upper_bytes": 134217728,
+          "allocation_events": 4,
+          "positive_control_rows": 4
+        }
+      },
+      "conv": {
+        "id": "conv-resources",
+        "primary_passed": null,
+        "tracked_allocator_scope": false,
+        "device_allocated_upper_bytes": 67183104,
+        "device_reserved_delta_bytes": 69206016,
+        "device_driver_sampled_delta_bytes": 165675008,
+        "host_pinned_upper_bytes": 16777216,
+        "pinned_output_bytes": 16777216,
+        "limit_each_bytes": 536870912,
+        "postscore_profile": {
+          "status": "observed_within_limit",
+          "numerical_passed": true,
+          "device_upper_bytes": 71263414,
+          "pinned_upper_bytes": 16777220,
+          "allocation_events": 141,
+          "positive_control_rows": 4
+        }
+      },
+      "norm": {
+        "id": "norm-resources",
+        "primary_passed": null,
+        "tracked_allocator_scope": false,
+        "device_allocated_upper_bytes": 50331648,
+        "device_reserved_delta_bytes": 50331648,
+        "device_driver_sampled_delta_bytes": 52428800,
+        "host_pinned_upper_bytes": 134217728,
+        "pinned_output_bytes": 134217728,
+        "limit_each_bytes": 536870912,
+        "postscore_profile": {
+          "status": "observed_within_limit",
+          "numerical_passed": true,
+          "device_upper_bytes": 52424715,
+          "pinned_upper_bytes": 134217728,
+          "allocation_events": 5,
+          "positive_control_rows": 4
+        }
+      }
+    },
+    "postscore_profiler_availability": "report_present"
+  }
+}

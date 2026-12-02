@@ -1,0 +1,19 @@
+{
+  "id": "holdout-030",
+  "category": "config",
+  "description": "Resolve transit settings for a profile: start with base settings, then override only the nested section keys named by the chosen profile. Return null when the queried key is undefined.",
+  "expected_behavior": "Resolve transit settings for a profile: start with base settings, then override only the nested section keys named by the chosen profile. Return null when the queried key is undefined.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/profiles_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "profiles_settings.profiles"
+}

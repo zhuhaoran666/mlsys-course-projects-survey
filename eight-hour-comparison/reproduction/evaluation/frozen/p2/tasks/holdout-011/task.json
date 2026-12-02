@@ -1,0 +1,19 @@
+{
+  "id": "holdout-011",
+  "category": "log",
+  "description": "Execute stock transfers between bins atomically. Reject nonpositive amounts, missing stock, and same-bin transfers. Return accepted flags and final quantities; rejecting a row must not create a new bin.",
+  "expected_behavior": "Execute stock transfers between bins atomically. Reject nonpositive amounts, missing stock, and same-bin transfers. Return accepted flags and final quantities; rejecting a row must not create a new bin.",
+  "editable_paths": [
+    "src/movement.py",
+    "src/stockroom.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "stockroom.transfers"
+}

@@ -1,0 +1,22 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(route(*({'b': ['a'], 'd': []},)),['a', 'b', 'd'])
+AssertionError: Lists differ: ['d', 'a', 'b'] != ['a', 'b', 'd']
+
+First differing element 0:
+'d'
+'a'
+
+- ['d', 'a', 'b']
++ ['a', 'b', 'd']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

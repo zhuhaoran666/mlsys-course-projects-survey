@@ -1,0 +1,19 @@
+{
+  "id": "holdout-002",
+  "category": "config",
+  "description": "Choose daily service capacity. Parse numeric TOML keys as integer week numbers; use the greatest configured week no greater than the requested week. Below every configured week return the default.",
+  "expected_behavior": "Choose daily service capacity. Parse numeric TOML keys as integer week numbers; use the greatest configured week no greater than the requested week. Below every configured week return the default.",
+  "editable_paths": [
+    "config/settings.toml",
+    "src/ceilings_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "ceilings_settings.ceilings"
+}

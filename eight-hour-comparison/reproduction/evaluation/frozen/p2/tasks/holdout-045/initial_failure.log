@@ -1,0 +1,24 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(reading(*(['co\\', 'operate', 'now', '', 'end'],)),['cooperate now', 'end'])
+AssertionError: Lists differ: ['co operate now', 'end'] != ['cooperate now', 'end']
+
+First differing element 0:
+'co operate now'
+'cooperate now'
+
+- ['co operate now', 'end']
+?     -
+
++ ['cooperate now', 'end']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

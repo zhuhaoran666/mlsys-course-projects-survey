@@ -1,0 +1,19 @@
+{
+  "id": "holdout-008",
+  "category": "config",
+  "description": "The default ticket status codes are open=O, active=A, done=D. The archive format serializes a sequence using the configured separator, default '|'. Unknown status names serialize using '?'.",
+  "expected_behavior": "The default ticket status codes are open=O, active=A, done=D. The archive format serializes a sequence using the configured separator, default '|'. Unknown status names serialize using '?'.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/flags_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "flags_settings.flags"
+}

@@ -1,0 +1,24 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(backfill(*([{'version': 1, 'rows': [{'name': ' Z', 'when': 6, 'rev': 4, 'amount': 10}]}, {'version': 2, 'rows': [{'station': 'z', 'clock': {'at': 7, 'revision': 1}, 'measurement': {'value': 0}}]}],)),[['z', 0]])
+AssertionError: Lists differ: [['z', 10]] != [['z', 0]]
+
+First differing element 0:
+['z', 10]
+['z', 0]
+
+- [['z', 10]]
+?        -
+
++ [['z', 0]]
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

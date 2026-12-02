@@ -1,0 +1,19 @@
+{
+  "id": "holdout-020",
+  "category": "log",
+  "description": "An INI-like club handbook contains sections and repeated key=value lines. Ignore blank lines and comments. A value may include = signs. In each section keep the last value for repeated keys; sections may reopen. The default section is ''.",
+  "expected_behavior": "An INI-like club handbook contains sections and repeated key=value lines. Ignore blank lines and comments. A value may include = signs. In each section keep the last value for repeated keys; sections may reopen. The default section is ''.",
+  "editable_paths": [
+    "src/grammar.py",
+    "src/handbook_reader.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "handbook_reader.handbook"
+}

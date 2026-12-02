@@ -1,0 +1,18 @@
+{
+  "id": "holdout-021",
+  "category": "function",
+  "description": "Pick the latest record at or before the target timestamp from sorted (timestamp,value) rows. With duplicate timestamps return the last one in input order. Return None before all rows.",
+  "expected_behavior": "Pick the latest record at or before the target timestamp from sorted (timestamp,value) rows. With duplicate timestamps return the last one in input order. Return None before all rows.",
+  "editable_paths": [
+    "src/tools_select_row.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_select_row.select_row"
+}

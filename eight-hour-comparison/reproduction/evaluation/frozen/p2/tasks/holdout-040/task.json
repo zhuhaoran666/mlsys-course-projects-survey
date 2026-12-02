@@ -1,0 +1,21 @@
+{
+  "id": "holdout-040",
+  "category": "log",
+  "description": "Merge structured station readings from pages. Ignore inactive rows. A station's timestamp+revision identifies the newest reading (timestamp first, then numeric revision). On complete ties preserve the first active row. Raw v1 uses legacy fields (name,when,rev,amount); v2 uses {station, clock:{at,revision}, measurement:{value}}. Normalize station whitespace/case, include negative and zero readings, return alphabetical [station,amount] pairs.",
+  "expected_behavior": "Merge structured station readings from pages. Ignore inactive rows. A station's timestamp+revision identifies the newest reading (timestamp first, then numeric revision). On complete ties preserve the first active row. Raw v1 uses legacy fields (name,when,rev,amount); v2 uses {station, clock:{at,revision}, measurement:{value}}. Normalize station whitespace/case, include negative and zero readings, return alphabetical [station,amount] pairs.",
+  "editable_paths": [
+    "src/codecs_v.py",
+    "src/formats.py",
+    "src/registry_rows.py",
+    "src/station_sync.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "station_sync.backfill"
+}

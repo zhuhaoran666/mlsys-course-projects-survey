@@ -1,0 +1,10 @@
+{
+  "p4_submission_sha256": "3ba07de48c0b937ffb9fa055a19ab819433345eeebe51a934a7be932f83ddfe3",
+  "p4_selection_sha256": "6046fbeef664b59d18e263c550545a9dbd7bf5c43ddd91c2b9f9cd1e9e825f4c",
+  "p4_search_code_sha256": "175937618fa7f1580906544549ba41feaacdc2e0fd02c187319609963307f3f4",
+  "p2_selected_strategy": "rewrite",
+  "p2_selected_sha256": "cd5e5d7288f72b446fac618478770f94ba70e663f099d19daebeebcb9eb6c768",
+  "p2_model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "p2_official_package_sha256": "6e1d6f6945b1a7138d76d4812066bb9efb3b4e1c8eeb57fdd901558a8f2bb9b2",
+  "p4_official_package_sha256": "dd11ff777cc187c501cd5a3d37eef194dfbc6a5e54662c5974e073cf18d5a35b"
+}

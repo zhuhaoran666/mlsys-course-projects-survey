@@ -1,0 +1,4 @@
+fallback="3s"
+[timeouts]
+sync="250ms"
+report="2m"

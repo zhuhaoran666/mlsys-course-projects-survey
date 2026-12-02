@@ -1,0 +1,38 @@
+{
+  "strategy": "rewrite",
+  "paired_families": {
+    "official": 24,
+    "ledger": 207,
+    "queues": 205,
+    "rating": 207,
+    "spans": 207
+  },
+  "ranking": [
+    {
+      "strategy": "rewrite",
+      "pass_macro": 0.5072275244491575,
+      "speed_gain_macro": 0.49566702056009665,
+      "seconds_macro": 5.013392850440054
+    },
+    {
+      "strategy": "edit",
+      "pass_macro": 0.3583663249675975,
+      "speed_gain_macro": 0.35152457086970723,
+      "seconds_macro": 3.84709843533089
+    },
+    {
+      "strategy": "plan-rewrite",
+      "pass_macro": 0.45069871568280895,
+      "speed_gain_macro": 0.42940687090857,
+      "seconds_macro": 8.240220402612682
+    },
+    {
+      "strategy": "plan-edit",
+      "pass_macro": 0.2497843761046306,
+      "speed_gain_macro": 0.24139054725709067,
+      "seconds_macro": 6.3428272795729175
+    }
+  ],
+  "protocol_sha256": "5b0435ec6d41e6dd0882e699958d80c5f202b301681ebcfb09aab29b4b60a1f9",
+  "selected_utc": "2026-12-02T15:53:08.598602+00:00"
+}

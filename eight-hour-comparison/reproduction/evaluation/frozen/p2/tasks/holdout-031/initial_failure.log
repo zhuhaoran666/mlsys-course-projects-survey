@@ -1,0 +1,26 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(packets(*(['02aa', 'bb', '010f'],)),['aabb', '0f'])
+AssertionError: Lists differ: ['0f'] != ['aabb', '0f']
+
+First differing element 0:
+'0f'
+'aabb'
+
+Second list contains 1 additional elements.
+First extra element 1:
+'0f'
+
+- ['0f']
++ ['aabb', '0f']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

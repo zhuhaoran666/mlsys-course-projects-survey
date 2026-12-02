@@ -1,0 +1,19 @@
+{
+  "id": "holdout-016",
+  "category": "config",
+  "description": "Read the current v2 decimal separator from formatting.decimal or the v1 setting decimal_mark. Fallback to a period within either version. Format integer cents as signed units and two fractional digits.",
+  "expected_behavior": "Read the current v2 decimal separator from formatting.decimal or the v1 setting decimal_mark. Fallback to a period within either version. Format integer cents as signed units and two fractional digits.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/legacy_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "legacy_settings.legacy"
+}

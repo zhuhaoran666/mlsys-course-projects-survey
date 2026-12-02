@@ -1,0 +1,19 @@
+{
+  "id": "holdout-005",
+  "category": "config",
+  "description": "The built-in gallery has three styles. Captions use a single space between first and last name, archive style uses a comma+space between last and first, and initials use a period between letters. Preserve spelling and case.",
+  "expected_behavior": "The built-in gallery has three styles. Captions use a single space between first and last name, archive style uses a comma+space between last and first, and initials use a period between letters. Preserve spelling and case.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/titles_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "titles_settings.titles"
+}

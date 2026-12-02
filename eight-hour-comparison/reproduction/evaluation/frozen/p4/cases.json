@@ -1,0 +1,378 @@
+{
+  "problem": "p04",
+  "correctness": [
+    {
+      "id": "matrix-normal-0",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 185900640,
+      "workload": {
+        "family": "matrix",
+        "M": 1811,
+        "K": 128,
+        "N": 1024
+      }
+    },
+    {
+      "id": "matrix-normal-1",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 154551969,
+      "workload": {
+        "family": "matrix",
+        "M": 2976,
+        "K": 256,
+        "N": 256
+      }
+    },
+    {
+      "id": "matrix-normal-2",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 190706809,
+      "workload": {
+        "family": "matrix",
+        "M": 6245,
+        "K": 1024,
+        "N": 256
+      }
+    },
+    {
+      "id": "matrix-normal-3",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 210630874,
+      "workload": {
+        "family": "matrix",
+        "M": 10883,
+        "K": 128,
+        "N": 1024
+      }
+    },
+    {
+      "id": "matrix-normal-4",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 177675591,
+      "workload": {
+        "family": "matrix",
+        "M": 27066,
+        "K": 128,
+        "N": 512
+      }
+    },
+    {
+      "id": "matrix-normal-5",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 92826716,
+      "workload": {
+        "family": "matrix",
+        "M": 55034,
+        "K": 1024,
+        "N": 1024
+      }
+    },
+    {
+      "id": "matrix-sequence",
+      "kind": "sequence",
+      "calls": 3,
+      "seed": 243272786,
+      "workload": {
+        "family": "matrix",
+        "M": 8474,
+        "K": 256,
+        "N": 256
+      }
+    },
+    {
+      "id": "matrix-resources",
+      "kind": "resource",
+      "calls": 1,
+      "seed": 59715818,
+      "workload": {
+        "family": "matrix",
+        "M": 65536,
+        "K": 1024,
+        "N": 1024
+      }
+    },
+    {
+      "id": "conv-normal-0",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 225921355,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 32,
+        "H": 128,
+        "W": 16,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "conv-normal-1",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 187400926,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "conv-normal-2",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 42186418,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 64,
+        "Cout": 32,
+        "H": 64,
+        "W": 64,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "conv-normal-3",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 241781214,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 32,
+        "Cout": 32,
+        "H": 128,
+        "W": 64,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "conv-normal-4",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 139777291,
+      "workload": {
+        "family": "conv",
+        "B": 8,
+        "Cin": 32,
+        "Cout": 32,
+        "H": 16,
+        "W": 32,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "conv-normal-5",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 176587187,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 16,
+        "Cout": 16,
+        "H": 32,
+        "W": 64,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "conv-sequence",
+      "kind": "sequence",
+      "calls": 3,
+      "seed": 115207502,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 32,
+        "W": 32,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "conv-resources",
+      "kind": "resource",
+      "calls": 1,
+      "seed": 187920958,
+      "workload": {
+        "family": "conv",
+        "B": 8,
+        "Cin": 64,
+        "Cout": 64,
+        "H": 128,
+        "W": 128,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "norm-normal-0",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 67080506,
+      "workload": {
+        "family": "norm",
+        "M": 1752,
+        "D": 128
+      }
+    },
+    {
+      "id": "norm-normal-1",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 7936516,
+      "workload": {
+        "family": "norm",
+        "M": 3393,
+        "D": 512
+      }
+    },
+    {
+      "id": "norm-normal-2",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 83573552,
+      "workload": {
+        "family": "norm",
+        "M": 6671,
+        "D": 1024
+      }
+    },
+    {
+      "id": "norm-normal-3",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 67131053,
+      "workload": {
+        "family": "norm",
+        "M": 11329,
+        "D": 512
+      }
+    },
+    {
+      "id": "norm-normal-4",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 197913524,
+      "workload": {
+        "family": "norm",
+        "M": 32194,
+        "D": 512
+      }
+    },
+    {
+      "id": "norm-normal-5",
+      "kind": "normal",
+      "calls": 1,
+      "seed": 221449028,
+      "workload": {
+        "family": "norm",
+        "M": 42079,
+        "D": 512
+      }
+    },
+    {
+      "id": "norm-sequence",
+      "kind": "sequence",
+      "calls": 3,
+      "seed": 76310138,
+      "workload": {
+        "family": "norm",
+        "M": 39176,
+        "D": 128
+      }
+    },
+    {
+      "id": "norm-resources",
+      "kind": "resource",
+      "calls": 1,
+      "seed": 95930515,
+      "workload": {
+        "family": "norm",
+        "M": 65536,
+        "D": 1024
+      }
+    }
+  ],
+  "performance": [
+    {
+      "id": "matrix-performance-1",
+      "seed": 179308201,
+      "workload": {
+        "family": "matrix",
+        "M": 34655,
+        "K": 512,
+        "N": 128
+      }
+    },
+    {
+      "id": "matrix-performance-2",
+      "seed": 205012820,
+      "workload": {
+        "family": "matrix",
+        "M": 14049,
+        "K": 256,
+        "N": 128
+      }
+    },
+    {
+      "id": "conv-performance-1",
+      "seed": 223961476,
+      "workload": {
+        "family": "conv",
+        "B": 1,
+        "Cin": 8,
+        "Cout": 16,
+        "H": 16,
+        "W": 128,
+        "kernel": 3
+      }
+    },
+    {
+      "id": "conv-performance-2",
+      "seed": 149550701,
+      "workload": {
+        "family": "conv",
+        "B": 2,
+        "Cin": 8,
+        "Cout": 32,
+        "H": 32,
+        "W": 128,
+        "kernel": 1
+      }
+    },
+    {
+      "id": "norm-performance-1",
+      "seed": 72766346,
+      "workload": {
+        "family": "norm",
+        "M": 17078,
+        "D": 512
+      }
+    },
+    {
+      "id": "norm-performance-2",
+      "seed": 149229614,
+      "workload": {
+        "family": "norm",
+        "M": 1233,
+        "D": 256
+      }
+    }
+  ],
+  "warmups": 5,
+  "measurements": 5,
+  "rounds": 3
+}

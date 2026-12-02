@@ -1,0 +1,8 @@
+{
+  "separator": "|",
+  "codes": {
+    "open": "O",
+    "active": "A",
+    "done": "A"
+  }
+}

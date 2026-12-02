@@ -1,0 +1,338 @@
+[
+  {
+    "id": "holdout-000",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-001",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-002",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-003",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-004",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-005",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-006",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-007",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-008",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-009",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-010",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-011",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-012",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-013",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-014",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-015",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-016",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-017",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-018",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-019",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-020",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-021",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-022",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-023",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-024",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-025",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-026",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-027",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-028",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-029",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-030",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-031",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-032",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-033",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-034",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-035",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-036",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-037",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-038",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-039",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-040",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-041",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-042",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-043",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-044",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-045",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-046",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  },
+  {
+    "id": "holdout-047",
+    "buggy_visible_fails": true,
+    "buggy_independent_fails": true,
+    "reference_visible": true,
+    "reference_combined": true
+  }
+]

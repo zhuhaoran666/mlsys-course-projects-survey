@@ -1,0 +1,18 @@
+{
+  "id": "holdout-026",
+  "category": "function",
+  "description": "Within [start,stop), list uncovered half-open intervals after clipping arbitrary overlapping or nested busy intervals. Ignore inverted intervals.",
+  "expected_behavior": "Within [start,stop), list uncovered half-open intervals after clipping arbitrary overlapping or nested busy intervals. Ignore inverted intervals.",
+  "editable_paths": [
+    "src/tools_gaps.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_gaps.gaps"
+}

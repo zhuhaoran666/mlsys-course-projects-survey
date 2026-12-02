@@ -1,0 +1,386 @@
+[
+  {
+    "id": "holdout-009",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 9,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-026",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 13,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-043",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 19,
+    "visible_tests": 2,
+    "independent_tests": 4
+  },
+  {
+    "id": "holdout-012",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 10,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-029",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 9,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-046",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 12,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-015",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 15,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-032",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 6,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-001",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 11,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-018",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 14,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-035",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 6,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-004",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 14,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-021",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 8,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-038",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 8,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-007",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 13,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-024",
+    "category": "function",
+    "editable_files": 1,
+    "editable_lines": 11,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-041",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 18,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-010",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 20,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-027",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 21,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-044",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 29,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-013",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 20,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-030",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 31,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-047",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 23,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-016",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 22,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-033",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 18,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-002",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 19,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-019",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 24,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-036",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 20,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-005",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 18,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-022",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 23,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-039",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 20,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-008",
+    "category": "config",
+    "editable_files": 2,
+    "editable_lines": 20,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-025",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 17,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-042",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 19,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-011",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 17,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-028",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 17,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-045",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 22,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-014",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 15,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-031",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 22,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-000",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 35,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-017",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 28,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-034",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 18,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-003",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 17,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-020",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 24,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-037",
+    "category": "log",
+    "editable_files": 2,
+    "editable_lines": 18,
+    "visible_tests": 2,
+    "independent_tests": 2
+  },
+  {
+    "id": "holdout-006",
+    "category": "log",
+    "editable_files": 3,
+    "editable_lines": 30,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-023",
+    "category": "log",
+    "editable_files": 5,
+    "editable_lines": 79,
+    "visible_tests": 2,
+    "independent_tests": 3
+  },
+  {
+    "id": "holdout-040",
+    "category": "log",
+    "editable_files": 4,
+    "editable_lines": 56,
+    "visible_tests": 2,
+    "independent_tests": 2
+  }
+]

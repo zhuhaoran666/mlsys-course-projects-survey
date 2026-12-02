@@ -1,0 +1,21 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(rollup(*([('z', 10), ('z', 14), ('z', 2)],)),{'z': 6})
+AssertionError: {'z': 4} != {'z': 6}
+- {'z': 4}
+?       ^
+
++ {'z': 6}
+?       ^
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

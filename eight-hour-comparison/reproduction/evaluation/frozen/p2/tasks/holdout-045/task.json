@@ -1,0 +1,19 @@
+{
+  "id": "holdout-045",
+  "category": "log",
+  "description": "In a text importer, blank lines terminate a paragraph. A backslash at line end joins the next physical line without a separating space. Remaining lines in a paragraph are joined with one space. Blank lines discard a pending continuation flag.",
+  "expected_behavior": "In a text importer, blank lines terminate a paragraph. A backslash at line end joins the next physical line without a separating space. Remaining lines in a paragraph are joined with one space. Blank lines discard a pending continuation flag.",
+  "editable_paths": [
+    "src/fragments.py",
+    "src/importer.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "importer.reading"
+}

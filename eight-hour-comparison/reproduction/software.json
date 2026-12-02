@@ -1,0 +1,29 @@
+{
+  "p2_final_sessions": [
+    {
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "cuda": "12.9",
+      "transformers": "4.57.1",
+      "python": "3.12.3",
+      "model_parameters": 7615616512
+    }
+  ],
+  "p4_final_sessions": [
+    {
+      "torch": "2.8.0a0+5228986c39.nv25.06",
+      "cuda": "12.9"
+    }
+  ],
+  "device": "RTX 5090",
+  "p2_precision": "BF16",
+  "p2_sampling": "greedy",
+  "p2_max_new_tokens_per_generation": 768,
+  "p2_max_patch_attempts": 2,
+  "p2_max_case_seconds": 120,
+  "p4_precision": "BF16 I/O; FP32 accumulation; TF32 disabled",
+  "p4_tooling": [
+    "PyTorch",
+    "Triton",
+    "Nsight Systems with CUPTI/NVTX; version unrecorded"
+  ]
+}

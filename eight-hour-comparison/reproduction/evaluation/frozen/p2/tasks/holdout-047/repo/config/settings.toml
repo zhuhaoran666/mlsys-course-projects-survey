@@ -1,0 +1,5 @@
+[aliases]
+ops="triage"
+triage="north"
+[targets]
+north="Desk 2"

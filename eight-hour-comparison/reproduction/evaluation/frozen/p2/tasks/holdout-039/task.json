@@ -1,0 +1,19 @@
+{
+  "id": "holdout-039",
+  "category": "config",
+  "description": "The standard ticket windows are [0,12), [12,18), [18,24), named early, core, late. Return the name for the matching hour using the configured start thresholds.",
+  "expected_behavior": "The standard ticket windows are [0,12), [12,18), [18,24), named early, core, late. Return the name for the matching hour using the configured start thresholds.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/epochs_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "epochs_settings.epochs"
+}

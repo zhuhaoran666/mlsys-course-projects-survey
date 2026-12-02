@@ -1,0 +1,8 @@
+{
+  "per_extra": 3,
+  "base": {
+    "pickup": 0,
+    "bike": 250,
+    "van": 400
+  }
+}

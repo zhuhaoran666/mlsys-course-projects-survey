@@ -1,0 +1,18 @@
+{
+  "id": "holdout-009",
+  "category": "function",
+  "description": "Allocate indivisible cents in proportion to positive integer weights. Distribute leftover cents by decreasing fractional remainder, ties by original position. Return [] for no weights.",
+  "expected_behavior": "Allocate indivisible cents in proportion to positive integer weights. Distribute leftover cents by decreasing fractional remainder, ties by original position. Return [] for no weights.",
+  "editable_paths": [
+    "src/tools_coins.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_coins.coins"
+}

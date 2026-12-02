@@ -1,0 +1,19 @@
+{
+  "id": "holdout-022",
+  "category": "config",
+  "description": "Built-in courier fees in cents: local pickup 0, bike 250, van 400; each extra item beyond the first costs the configured per-extra amount (35). Negative or zero item count costs zero.",
+  "expected_behavior": "Built-in courier fees in cents: local pickup 0, bike 250, van 400; each extra item beyond the first costs the configured per-extra amount (35). Negative or zero item count costs zero.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/order_fee_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "order_fee_settings.order_fee"
+}

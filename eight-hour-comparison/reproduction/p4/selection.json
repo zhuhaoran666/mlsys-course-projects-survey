@@ -1,0 +1,67 @@
+{
+  "policy_summary": {
+    "matrix": {
+      "train": 1453,
+      "validation": 362,
+      "validation_scores": {
+        "0": 0.9288920900579702,
+        "5": 0.9285107047242366,
+        "15": 0.93098880265377,
+        "35": 0.931908982268977
+      },
+      "neighbors": 35,
+      "ranking": [
+        "fusedgroup",
+        "fused8192",
+        "eager8192",
+        "stage4096",
+        "eager2048",
+        "stream2048",
+        "page4096",
+        "reference"
+      ]
+    },
+    "conv": {
+      "train": 1452,
+      "validation": 356,
+      "validation_scores": {
+        "0": 0.747673485166829,
+        "5": 0.829729354428142,
+        "15": 0.8313581195651502,
+        "35": 0.83146078335618
+      },
+      "neighbors": 35,
+      "ranking": [
+        "convsplit",
+        "eager8192",
+        "convstream",
+        "channelslast",
+        "page4096",
+        "reference"
+      ]
+    },
+    "norm": {
+      "train": 1452,
+      "validation": 362,
+      "validation_scores": {
+        "0": 0.9994002919713391,
+        "5": 0.9998113388793461,
+        "15": 0.998680260325879,
+        "35": 0.9996079535123564
+      },
+      "neighbors": 5,
+      "ranking": [
+        "fusedgroup",
+        "fused8192",
+        "eager8192",
+        "stage4096",
+        "eager2048",
+        "stream2048",
+        "page4096",
+        "reference"
+      ]
+    }
+  },
+  "sha256": "3ba07de48c0b937ffb9fa055a19ab819433345eeebe51a934a7be932f83ddfe3",
+  "completed_units": 5437
+}

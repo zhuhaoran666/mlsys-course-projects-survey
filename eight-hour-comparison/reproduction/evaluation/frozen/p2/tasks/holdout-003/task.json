@@ -1,0 +1,19 @@
+{
+  "id": "holdout-003",
+  "category": "log",
+  "description": "Resolve a team directory with nested team references prefixed by @. Expand members in encounter order. Ignore dangling teams and cycles, emit each person only once even when reachable by multiple paths.",
+  "expected_behavior": "Resolve a team directory with nested team references prefixed by @. Expand members in encounter order. Ignore dangling teams and cycles, emit each person only once even when reachable by multiple paths.",
+  "editable_paths": [
+    "src/directory.py",
+    "src/teamwalk.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "directory.roster"
+}

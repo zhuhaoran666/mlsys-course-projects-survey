@@ -1,0 +1,18 @@
+{
+  "id": "holdout-038",
+  "category": "function",
+  "description": "Convert local decimal totals supplied as strings into cents using decimal ROUND_HALF_UP, then sum the individually rounded item values; refunds may be negative.",
+  "expected_behavior": "Convert local decimal totals supplied as strings into cents using decimal ROUND_HALF_UP, then sum the individually rounded item values; refunds may be negative.",
+  "editable_paths": [
+    "src/tools_settle.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_settle.settle"
+}

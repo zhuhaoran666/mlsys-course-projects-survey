@@ -1,0 +1,28 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(batches(*([3, None, 2, 2], 5)),[[3], [2, 2]])
+AssertionError: Lists differ: [[3], [2], [2]] != [[3], [2, 2]]
+
+First differing element 1:
+[2]
+[2, 2]
+
+First list contains 1 additional elements.
+First extra element 2:
+[2]
+
+- [[3], [2], [2]]
+?         -  -
+
++ [[3], [2, 2]]
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

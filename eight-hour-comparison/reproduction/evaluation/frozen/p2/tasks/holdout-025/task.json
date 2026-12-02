@@ -1,0 +1,19 @@
+{
+  "id": "holdout-025",
+  "category": "log",
+  "description": "A branch may loan multiple copies of the same book. A return closes only the earliest open loan for that reader/book; active counts must never be negative. Report outstanding counts per reader.",
+  "expected_behavior": "A branch may loan multiple copies of the same book. A return closes only the earliest open loan for that reader/book; active counts must never be negative. Report outstanding counts per reader.",
+  "editable_paths": [
+    "src/loan_index.py",
+    "src/reader_log.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "reader_log.lending"
+}

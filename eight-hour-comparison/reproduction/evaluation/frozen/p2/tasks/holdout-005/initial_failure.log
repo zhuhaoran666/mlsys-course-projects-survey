@@ -1,0 +1,20 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 21, in test_observable_1
+    self.check_config(None,['archive', 'Ada', 'Jones'],'Jones, Ada')
+  File "tests/test_behavior.py", line 12, in check_config
+    self.assertEqual(titles(request), answer)
+AssertionError: 'Ada, Jones' != 'Jones, Ada'
+- Ada, Jones
++ Jones, Ada
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

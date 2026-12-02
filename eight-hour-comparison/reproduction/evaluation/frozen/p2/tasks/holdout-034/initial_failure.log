@@ -1,0 +1,26 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(summarize(*([[('b', True)], [('b', False), ('a', True)]],)),[('b', 1, 2), ('a', 1, 1)])
+AssertionError: Lists differ: [('b', 0, 1), ('a', 1, 1)] != [('b', 1, 2), ('a', 1, 1)]
+
+First differing element 0:
+('b', 0, 1)
+('b', 1, 2)
+
+- [('b', 0, 1), ('a', 1, 1)]
+?        ^  ^
+
++ [('b', 1, 2), ('a', 1, 1)]
+?        ^  ^
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

@@ -1,0 +1,19 @@
+{
+  "id": "holdout-017",
+  "category": "log",
+  "description": "Receive shipment lines and flush whenever the next item would exceed capacity, preserving the original order. An oversize item has its own batch. Consecutive flush events and EOF must never yield empty batches.",
+  "expected_behavior": "Receive shipment lines and flush whenever the next item would exceed capacity, preserving the original order. An oversize item has its own batch. Consecutive flush events and EOF must never yield empty batches.",
+  "editable_paths": [
+    "src/cart.py",
+    "src/dispatch.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "dispatch.batches"
+}

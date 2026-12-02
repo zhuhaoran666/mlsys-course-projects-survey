@@ -1,0 +1,15 @@
+{
+  "base": {
+    "bus": {
+      "fee": 4,
+      "wait": 8
+    }
+  },
+  "profiles": {
+    "express": {
+      "bus": {
+        "fee": 7
+      }
+    }
+  }
+}

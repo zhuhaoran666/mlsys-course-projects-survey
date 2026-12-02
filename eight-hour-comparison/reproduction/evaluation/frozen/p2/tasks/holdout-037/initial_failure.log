@@ -1,0 +1,22 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(cycle_jobs(*([('a', 5), ('b', 1), ('c', 2)], 2)),['b', 'c', 'a'])
+AssertionError: Lists differ: ['a', 'b', 'c'] != ['b', 'c', 'a']
+
+First differing element 0:
+'a'
+'b'
+
+- ['a', 'b', 'c']
++ ['b', 'c', 'a']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

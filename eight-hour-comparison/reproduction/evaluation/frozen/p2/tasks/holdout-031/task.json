@@ -1,0 +1,19 @@
+{
+  "id": "holdout-031",
+  "category": "log",
+  "description": "Stream bytes in arbitrary chunks. Each packet is a one-byte unsigned length followed by its body. Keep incomplete packets across chunks, emit completed payloads as hex, and ignore an incomplete final suffix. Empty packets are valid.",
+  "expected_behavior": "Stream bytes in arbitrary chunks. Each packet is a one-byte unsigned length followed by its body. Keep incomplete packets across chunks, emit completed payloads as hex, and ignore an incomplete final suffix. Empty packets are valid.",
+  "editable_paths": [
+    "src/framebuf.py",
+    "src/wire.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "wire.packets"
+}

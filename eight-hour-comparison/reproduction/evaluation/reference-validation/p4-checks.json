@@ -1,0 +1,8 @@
+{
+  "backend": "CPU mathematical/reference smoke, no CUDA scoring",
+  "torch": "2.15.0",
+  "heldout_checks_with_reference": 24,
+  "reserved_bucket_and_public_disjoint_passed": true,
+  "pair_side_resume_retains_first_measurement": true,
+  "elapsed_seconds": 1.9445498330169357
+}

@@ -1,0 +1,18 @@
+{
+  "id": "holdout-046",
+  "category": "function",
+  "description": "Interpolate linearly between adjacent calibration points sorted by input. Clamp outside endpoints. Exact sample coordinates must return their recorded value.",
+  "expected_behavior": "Interpolate linearly between adjacent calibration points sorted by input. Clamp outside endpoints. Exact sample coordinates must return their recorded value.",
+  "editable_paths": [
+    "src/tools_bracket.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_bracket.bracket"
+}

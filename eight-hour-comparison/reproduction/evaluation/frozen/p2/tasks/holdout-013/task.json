@@ -1,0 +1,19 @@
+{
+  "id": "holdout-013",
+  "category": "config",
+  "description": "Read durations written as positive integer amounts followed by ms, s or m; normalize to integer milliseconds. If a key is missing, return the configured fallback duration.",
+  "expected_behavior": "Read durations written as positive integer amounts followed by ms, s or m; normalize to integer milliseconds. If a key is missing, return the configured fallback duration.",
+  "editable_paths": [
+    "config/settings.toml",
+    "src/interval_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "interval_settings.interval"
+}

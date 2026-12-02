@@ -1,0 +1,18 @@
+{
+  "id": "holdout-007",
+  "category": "function",
+  "description": "Return each window’s largest observed value for complete windows of positive integer width. Equal maxima expire independently and an oversized window returns [].",
+  "expected_behavior": "Return each window’s largest observed value for complete windows of positive integer width. Equal maxima expire independently and an oversized window returns [].",
+  "editable_paths": [
+    "src/tools_window_max.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_window_max.window_max"
+}

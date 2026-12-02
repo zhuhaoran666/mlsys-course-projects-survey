@@ -1,0 +1,22 @@
+{
+  "low_ram.py": {
+    "revision": "bbcc5fc5625decf6ec5895365a560aacf7e87a08",
+    "sha256": "8810e07d4309e390d89a694c68507ab6190ebadd2a5e996f71b970ccf39e6427",
+    "url": "https://github.com/zhuhaoran666/mlsys-course-projects-survey/blob/bbcc5fc5625decf6ec5895365a560aacf7e87a08/pilot-5090/p2/low_ram.py"
+  },
+  "file_mode.py": {
+    "revision": "bbcc5fc5625decf6ec5895365a560aacf7e87a08",
+    "sha256": "49c66352fc4803c0a0ad97e0a11522c98737575cb2ce377e02f4d992562dee35",
+    "url": "https://github.com/zhuhaoran666/mlsys-course-projects-survey/blob/bbcc5fc5625decf6ec5895365a560aacf7e87a08/pilot-5090/p2/file_mode.py"
+  },
+  "run_p2.py": {
+    "revision": "bbcc5fc5625decf6ec5895365a560aacf7e87a08",
+    "sha256": "6938d3e2567e8725b733db3e2f6c8e269a17cdcea401166202d9b55bc3d65c85",
+    "url": "https://github.com/zhuhaoran666/mlsys-course-projects-survey/blob/bbcc5fc5625decf6ec5895365a560aacf7e87a08/pilot-5090/p2/run_p2.py"
+  },
+  "probes.py": {
+    "revision": "bbcc5fc5625decf6ec5895365a560aacf7e87a08",
+    "sha256": "918b30129814f40ced6953fb74745fee3283d2cd9e1634b4d831749780209703",
+    "url": "https://github.com/zhuhaoran666/mlsys-course-projects-survey/blob/bbcc5fc5625decf6ec5895365a560aacf7e87a08/pilot-5090/p2/probes.py"
+  }
+}

@@ -1,0 +1,26 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(revise(*([['edit', 'a', '1'], ['edit', 'a', '2'], ['undo', 'a'], ['edit', 'a', '3'], ['read', 'a'], ['redo', 'a'], ['read', 'a']],)),['3', '3'])
+AssertionError: Lists differ: ['2', '3'] != ['3', '3']
+
+First differing element 0:
+'2'
+'3'
+
+- ['2', '3']
+?   ^
+
++ ['3', '3']
+?   ^
+
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

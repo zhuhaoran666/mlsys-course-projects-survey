@@ -1,0 +1,18 @@
+{
+  "id": "holdout-035",
+  "category": "function",
+  "description": "Count events in local hours for a fixed UTC offset in minutes. Each event is an integer UTC minute, including negative epochs. Return sorted (hour,count) pairs for present hours 0..23.",
+  "expected_behavior": "Count events in local hours for a fixed UTC offset in minutes. Each event is an integer UTC minute, including negative epochs. Return sorted (hour,count) pairs for present hours 0..23.",
+  "editable_paths": [
+    "src/tools_local_hour.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "tools_local_hour.local_hour"
+}

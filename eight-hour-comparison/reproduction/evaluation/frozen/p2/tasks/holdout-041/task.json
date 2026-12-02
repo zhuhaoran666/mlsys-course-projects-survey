@@ -1,0 +1,19 @@
+{
+  "id": "holdout-041",
+  "category": "config",
+  "description": "Return the active notification policy for a named team. Choose an explicitly set boolean team value before the organization default, preserving false.",
+  "expected_behavior": "Return the active notification policy for a named team. Choose an explicitly set boolean team value before the organization default, preserving false.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/notices_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "notices_settings.notices"
+}

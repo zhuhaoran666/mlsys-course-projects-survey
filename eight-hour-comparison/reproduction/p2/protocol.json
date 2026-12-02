@@ -1,0 +1,14 @@
+{
+  "protocol": "p2-8h-v1",
+  "strategies": [
+    "rewrite",
+    "edit",
+    "plan-rewrite",
+    "plan-edit"
+  ],
+  "model_revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "package_sha256": "6e1d6f6945b1a7138d76d4812066bb9efb3b4e1c8eeb57fdd901558a8f2bb9b2",
+  "candidate_sha256": "fd2cb990bdfff4261f5336caebe7243d8328b6bee6447f8aa09e1e5d0442c6e3",
+  "families_sha256": "0eb6e7f5d3d58b38525da831f4fe8ff39da5fe3b3af6dd16515a070b9e653e46",
+  "fixtures_sha256": "b61c07c479a0fee0dd0674280bd99bed5fe3e91178873ef72dbaef8f0c4e853d"
+}

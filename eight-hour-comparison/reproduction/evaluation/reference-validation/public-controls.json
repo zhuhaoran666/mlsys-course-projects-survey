@@ -1,0 +1,82 @@
+[
+  {
+    "id": "public-000",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-001",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-002",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-003",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-004",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-005",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-006",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-007",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-008",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-009",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-010",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-011",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-012",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-013",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-014",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  },
+  {
+    "id": "public-015",
+    "course_reference_pass": true,
+    "original_bug_fails": true
+  }
+]

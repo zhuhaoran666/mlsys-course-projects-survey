@@ -1,0 +1,22 @@
+test_observable_1 (test_behavior.Contract.test_observable_1) ... FAIL
+test_observable_2 (test_behavior.Contract.test_observable_2) ... ok
+
+======================================================================
+FAIL: test_observable_1 (test_behavior.Contract.test_observable_1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_behavior.py", line 10, in test_observable_1
+    self.assertEqual(transfers(*({'x': 3}, [['x', 'y', 3]])),([True], {'x': 0, 'y': 3}))
+AssertionError: Tuples differ: ([False], {'x': 3}) != ([True], {'x': 0, 'y': 3})
+
+First differing element 0:
+[False]
+[True]
+
+- ([False], {'x': 3})
++ ([True], {'x': 0, 'y': 3})
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

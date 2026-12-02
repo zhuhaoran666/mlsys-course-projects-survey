@@ -1,0 +1,19 @@
+{
+  "id": "holdout-036",
+  "category": "config",
+  "description": "Rules allow delivery on listed weekday names. Weekday numbers follow Monday=0 through Sunday=6. Normalize mixed-case configuration names and handle an empty configured schedule.",
+  "expected_behavior": "Rules allow delivery on listed weekday names. Weekday numbers follow Monday=0 through Sunday=6. Normalize mixed-case configuration names and handle an empty configured schedule.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/allow_day_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "allow_day_settings.allow_day"
+}

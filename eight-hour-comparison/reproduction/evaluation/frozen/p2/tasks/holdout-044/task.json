@@ -1,0 +1,19 @@
+{
+  "id": "holdout-044",
+  "category": "config",
+  "description": "Rate tiers consist of inclusive minimum quantities and corresponding unit prices. Return the unit price at the greatest qualifying minimum regardless of JSON ordering. A tier at zero always exists.",
+  "expected_behavior": "Rate tiers consist of inclusive minimum quantities and corresponding unit prices. Return the unit price at the greatest qualifying minimum regardless of JSON ordering. A tier at zero always exists.",
+  "editable_paths": [
+    "config/settings.json",
+    "src/ladder_settings.py"
+  ],
+  "test_command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "timeout_seconds": 120,
+  "entry_point": "ladder_settings.ladder"
+}
