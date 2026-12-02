@@ -1,0 +1,16 @@
+{
+  "audited_at": "2026-12-02T16:57:33+08:00",
+  "scope": "Frozen surrogate grading. Official hidden tests unavailable. No GPU execution in fixture audit.",
+  "sha256": {
+    "frozen/p2/manifest.sha256": "99f99684018c111ef9c0161f5a0d491ce2e84765c9cb1375c91ea1d4b7f51bdb",
+    "frozen/p4/manifest.sha256": "3946649087e465e66dee28528587c8f0466d9396bb07cc468a42cf18007a8c7f",
+    "frozen/public/manifest.sha256": "6ed2762e953840bae6097c8a5c5367451f86817920f5b0f1aa4ae4f2725d1ba8",
+    "score_p4.py": "145a7b57b5f058b1bfeb03ef5225a3b9a98f2bcd2324c396b003c42c395bcda0",
+    "reference-validation/checks.json": "f04bf82c93b033dbff109564bdc15c5054d4d3b04d717e2b0f79908b10d156e7",
+    "reference-validation/public-controls.json": "a79d5ed72c82ef8a2faf3d3020a0878f9fae8fc44a7eb5cd362c83a5483bc02d",
+    "reference-validation/p4-checks.json": "37fff6ad2d4ae2f61de369f0d2ee91f666bdae904ba9569f7dddc09ac5eeaa27",
+    "reference-validation/inventory.json": "ae92e6912acefaf01aaf68a2d5e50682f8501d1e86c790bca4ad14263a80640a",
+    "official/p02-public.zip": "6e1d6f6945b1a7138d76d4812066bb9efb3b4e1c8eeb57fdd901558a8f2bb9b2",
+    "official/p04-public.zip": "dd11ff777cc187c501cd5a3d37eef194dfbc6a5e54662c5974e073cf18d5a35b"
+  }
+}
